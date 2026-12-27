@@ -3,7 +3,7 @@
 Offline-first medicine and health readings tracker for Android and iOS. Current scope: patient app with data on the phone. Caregiver mode is backlog.
 
 - Brief: `docs/00-overview/PROJECT-BRIEF.md`
-- PRD: `docs/01-product/PRD.md` (not yet written)
+- PRD: `docs/01-product/PRD.md`
 - Android: `android/` (Kotlin, Jetpack Compose). iOS: `ios/` (Swift, SwiftUI).
 
 ## Rules
