@@ -1,0 +1,38 @@
+# OS / temp
+.DS_Store
+*.tmp
+*.swp
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+**/secrets/
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.keystore
+*.jks
+keystore.properties
+local.properties
+*.xcconfig.local
+
+# Android
+.gradle/
+build/
+captures/
+.idea/
+*.iml
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# iOS
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# Evidence and mockup images
+.evidence/
+docs/02-design/mockups/**/*.png
