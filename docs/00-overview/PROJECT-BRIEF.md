@@ -1,5 +1,7 @@
 # Product Brief: Nadi (Medicine and Health Readings Tracker)
 
+> **Historical brainstorm.** Later decisions replace parts of it: the current work is Phase 1 only, a patient app that keeps data on the phone, released as open source. Accounts, caregiver mode and camera scan are backlog, and the first languages are English and Bahasa Malaysia.
+
 Brainstorm output, 26 to 27 December 2026.
 
 **App name: Nadi** ("pulse" in Malay). **[Confirmed]** Trademark and app store clearance not yet done.

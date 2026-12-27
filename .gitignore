@@ -36,3 +36,20 @@ DerivedData/
 # Evidence and mockup images
 .evidence/
 docs/02-design/mockups/**/*.png
+
+# More signing, config and build output
+*.p8
+*.pfx
+*.cer
+Local.xcconfig
+google-services.json
+GoogleService-Info.plist
+*.apk
+*.aab
+*.ipa
+*.xcresult
+*.dSYM/
+*.hprof
+*.log
+*.db
+.claude/settings.local.json
