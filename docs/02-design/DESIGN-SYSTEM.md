@@ -77,9 +77,9 @@ Penpot library components (on the `Components` page): `button/primary`, `button/
 | Button | 56 high, fully rounded, grows with text | default; pressed, disabled and focus not drawn |
 | Chip | 48 high, radius 14 | off, selected (border width 2 and tint) |
 | Period row with time button | Tick box, period name, pencil and time | ticked, unticked; large text stacks |
-| Reading field | Label, large value, unit | idle, active, empty. An input-limit problem is shown by the dialog, with no red border |
+| Reading field | Label, large value, unit. In blood pressure entry the three fields are 104, 104 and 126 wide at 390, so "Pulse (optional)" fits on one line | idle, active, empty. An input-limit problem is shown by the dialog, with no red border |
 | Number keyboard | The phone's own, not a Nadi component. The mockups show an illustration | with a decimal key for glucose and weight |
-| Text input | Label above, 56 high | empty, filled, focused, error |
+| Text input | Label above, 56 high. An optional field's label ends "(optional)" | empty, filled, focused, error |
 | Bottom bar | Fixed bar with a 1 px `divider` line and the main button; drawn in place | at the bottom; above the keyboard. At large text there is no fixed bar: the button scrolls with the form |
 | Chart legend | Round teal marker and square grey marker, each with a `text-secondary` label | same on week and month |
 | Card | Radius 20 or 24 | plain, due (teal border, medicines and readings), just logged (summary and Undo, no border), completed, warning |

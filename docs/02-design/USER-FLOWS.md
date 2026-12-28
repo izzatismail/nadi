@@ -33,7 +33,7 @@ Due: from its time until logged, up to midnight or 2 hours after its time, which
                 (a log after midnight belongs to the scheduled day)
 Correct a log:  Undo on the card or row, 10 s (screen reader: until leaving the screen);
                 reverses only what that action logged
-                later: Change (dose log) or Edit dose (history) -> Taken | Skipped | Not taken yet
+                later: Change (dose log) or Edit dose (history) -> Taken | Skipped | Not taken yet (today) or Not recorded (past day)
 ```
 
 ## 3. Reading (US-03, REC-02, REC-03)
@@ -47,7 +47,7 @@ Reading reminder, or "Enter reading" on Today -> entry screen with number keyboa
       save fails          -> "Could not save" -> Try again | Cancel (entries kept)
 Reminder not acted on -> repeats after 30 minutes
 Reading reminder: "Snooze 10 min", no "Skip", also with details hidden
-BP: pulse is optional
+BP: pulse is optional, labelled "(optional)"
 9 pm: due BP or glucose not logged -> "Not logged yet today"
 ```
 

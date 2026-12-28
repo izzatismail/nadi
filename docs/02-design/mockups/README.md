@@ -11,11 +11,11 @@ Tokens and styles: [DESIGN-SYSTEM.md](../DESIGN-SYSTEM.md).
 |---|---|
 | 1 Setup | setup-hide-details-default |
 | 2 Today | home-due, home-just-taken, home-later |
-| 3 Readings | add-reading-bp, add-reading-bp-confirm, add-reading-glucose-filled, add-reading-pulse-filled, add-reading-weight-filled, edit-reading-default |
+| 3 Readings | add-reading-bp, add-reading-bp-confirm, add-reading-glucose-filled, add-reading-pulse-filled, add-reading-weight-filled, edit-reading-default, edit-dose-default, error-save-failed |
 | 4 Medicines | add-medicine, add-medicine-error, add-medicine-error-schedule, add-medicine-chosen-days, add-medicine-time-picker, edit-medicine-default |
 | 5 Summary | summary-week, summary-month-data |
 | 8 Notifications | notifications-hidden-details |
-| 9 Large text and dark | home-due-bm-large-text, home-due (dark), add-reading-glucose-filled (dark), summary-month-data (dark) |
+| 9 Large text and dark | home-due-bm-large-text, add-medicine-bm-large-text, add-reading-bp-bm-large-text, home-due (dark), add-reading-glucose-filled (dark), summary-month-data (dark) |
 
 All other images were exported on 2026-12-28 with the chosen font.
 

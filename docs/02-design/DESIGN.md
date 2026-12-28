@@ -37,6 +37,9 @@ These are design choices. They are not approval of the mockups and they do not c
 | Pulse in blood pressure entry | Optional. |
 | Appointment with a date but no time | One reminder at 9:00 am the day before. A reminder time already passed is not sent. |
 | Hidden details | Include appointment details, and stay hidden until the user chooses to show them. |
+| Hide-details wording (setup and notification screens) | The two new wordings are accepted as drawn. |
+| A past day's dose with no log | Edit dose says "Not recorded". Today keeps "Not taken yet". |
+| Optional fields | Dose and pulse are labelled "(optional)", like the note. |
 
 The "per medicine" times rule is more specific than MED-01 ("each editable"). Several decisions above, including the eight from the second review, also need PRD wording. Changing the PRD needs approval.
 
@@ -80,9 +83,9 @@ Dark theme is drawn for home-due, home-notifications-off, add-reading-glucose, s
 ### Correcting a dose
 - After "I took it", "I took all" or "I skipped it", Undo appears in place on the dose card (home-just-taken) or on the dose row in the dose log (dose-log-just-taken).
 - Undo stays 10 seconds; with a screen reader on, until the user leaves the screen. It reverses only the doses logged by that action. Each new log gets its own Undo. After that, the card moves to "Done today".
-- Later, "Change" in the dose log, or Edit dose in history, offers Taken, Skipped and **Not taken yet**. "Not taken yet" removes the log.
-- Undo and "Not taken yet" are changes, not deletions. The delete snackbar and erase rules (DEL-01 to DEL-10) do not apply to them.
-- Proposed: after Undo or "Not taken yet", reminder times still ahead fire as usual (MED-02), times already passed are not sent again, and without a new log the dose is counted "not recorded" 2 hours after its time (SUM-03).
+- Later, "Change" in the dose log, or Edit dose in history, offers Taken, Skipped and a third choice that removes the log: **Not taken yet** for today's dose, **Not recorded** for a past day's dose.
+- Undo, "Not taken yet" and "Not recorded" are changes, not deletions. The delete snackbar and erase rules (DEL-01 to DEL-10) do not apply to them.
+- Proposed: after Undo or removing a log, reminder times still ahead fire as usual (MED-02), times already passed are not sent again, and without a new log the dose is counted "not recorded" 2 hours after its time (SUM-03).
 
 ### Editing and adding medicines and reading times
 - A dose already logged stays logged when its time changes, and no second reminder is sent for it that day.
@@ -93,7 +96,7 @@ Dark theme is drawn for home-due, home-notifications-off, add-reading-glucose, s
 - Reading reminder times follow the same rules.
 
 ### Form checks
-- Dose text is optional. Pulse is optional in blood pressure entry.
+- Dose text is optional. Pulse is optional in blood pressure entry. Their labels say so: "Dose (optional)" and "Pulse (optional)", like "Note (optional)".
 - Proposed: a medicine needs a name, at least one ticked time of day, and, with "Chosen days", at least one day. Errors are shown as text under the field or group, and the form keeps what was entered.
 
 ### Main button on forms
@@ -142,6 +145,7 @@ Dark theme is drawn for home-due, home-notifications-off, add-reading-glucose, s
 
 - SET-07a is used exactly in English.
 - The privacy notice is **placeholder text**, marked "[Placeholder]". It must be written before build.
+- The two new hide-details wordings, "Not recorded" for a past day and the "(optional)" labels are accepted.
 - All other wording is Proposed. All Bahasa Malaysia text is a **draft** and needs review by a fluent speaker, including the medical notice and the tag "Pening".
 
 ## Accessibility
@@ -264,4 +268,4 @@ Platform limits that may affect the design are **Unverified**: exact alarm and b
 
 ## Proposed items (need a yes or no)
 
-Tabs; greeting; "Choose one by one" and "Skip or snooze"; "I skipped it"; dose log "Change"; how long a reading stays due; reminders after Undo; form checks other than the two optional fields; hide-details wording; "I can see it" and "I can't see it" screens; "Not now" on the permission screen; snooze on a hidden dose reminder; no button on a cut-off notification; blood pressure auto-advance; follow-up saved unmarked; all records screen and its filters; choose-reading list; home empty, later, all-done and loading states; save error dialog; "Keep my data" as the main button on delete all; 12-hour display following the phone; week starting Monday; the error colour.
+Tabs; greeting; "Choose one by one" and "Skip or snooze"; "I skipped it"; dose log "Change"; how long a reading stays due; reminders after Undo; form checks other than the two optional fields; "I can see it" and "I can't see it" screens; "Not now" on the permission screen; snooze on a hidden dose reminder; no button on a cut-off notification; blood pressure auto-advance; follow-up saved unmarked; all records screen and its filters; choose-reading list; home empty, later, all-done and loading states; save error dialog; "Keep my data" as the main button on delete all; 12-hour display following the phone; week starting Monday; the error colour.
