@@ -102,7 +102,7 @@ Only the components listed for the Penpot library are reusable there; the rest a
 
 - Logging actions are in the past tense: "I took all 3", "I took it", "I skipped it".
 - In the dose log, the two buttons sit side by side; the primary one takes the remaining width.
-- A logged row shows one text action: "Undo" for the latest log, "Change" for earlier ones.
+- A logged row shows one text action: "Undo" while it is still offered, then "Change".
 
 ### Form errors
 
