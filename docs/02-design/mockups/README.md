@@ -1,6 +1,6 @@
 # Nadi mockups
 
-Status: **the lighter teal (teal2, `#367C80`) is the chosen colour. No mockup is approved yet.** Sample data only. Images are kept on this machine and are not committed.
+Status: **the lighter teal (teal2, `#367C80`) is the chosen colour. The 70 mockups listed here were approved on 2026-12-28 (APR-043).** Not approved: the placeholder privacy notice, the Bahasa Malaysia draft for release and the input-error limits (OI-9). Sample data only. Images are kept on this machine and are not committed.
 
 Shared by Android and iOS, 390 wide (844 high; taller where the image shows a whole scrolling screen). Penpot file ID `f58314f6-2d68-802a-8009-29f5a1de0c9e`.
 Tokens and styles: [DESIGN-SYSTEM.md](../DESIGN-SYSTEM.md).
@@ -76,7 +76,7 @@ Bahasa Malaysia text in the large-text images is a draft translation. Those imag
 | `mobile/history-deleted-undo-teal2-light.png` | history | deleted-undo | light | DEL-01, DEL-02, DEL-09 | `fd42962c-78f9-80dc-8009-2a15c689b0a2` | `4ae4e90a88887e98fc1f03fd5041b2195da39bdc2499718b2cfb4f89994d03c4` |
 | `mobile/edit-reading-default-teal2-light.png` | edit-reading | default | light | REC-08, DEL-01 | `fd42962c-78f9-80dc-8009-2a15c6a868ee` | `64760669f1870c83bb4b2f5e74af7311eb9dc5a699b4cbfbb5389ea5fe5a6cb6` |
 | `mobile/edit-dose-default-teal2-light.png` | edit-dose | default | light | MED-04, SUM-03a | `fd42962c-78f9-80dc-8009-2a15c6c558f4` | `e058770a07d0943d3dfdabd626a1f00c705546fb0fa089b6188efe9e6227737b` |
-| `mobile/error-save-failed-teal2-light.png` | error-save | failed | light | Proposed | `fd42962c-78f9-80dc-8009-2a15c6d9e644` | `83bcd36bf4aab5f7cd5b8c4d16e591714d0312212d9fff4d8f59936d5397741d` |
+| `mobile/error-save-failed-teal2-light.png` | error-save | failed | light | none (accepted design item) | `fd42962c-78f9-80dc-8009-2a15c6d9e644` | `83bcd36bf4aab5f7cd5b8c4d16e591714d0312212d9fff4d8f59936d5397741d` |
 
 ### 4 Medicines
 

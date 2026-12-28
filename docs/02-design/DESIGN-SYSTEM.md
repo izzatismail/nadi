@@ -1,6 +1,6 @@
 # Nadi: Design System
 
-Status: **Proposed**. The colour (teal2) is chosen; nothing else is approved. Based on PRD v0.4. One design for Android and iOS. Behaviour and accessibility: [DESIGN.md](DESIGN.md). Mockups: [mockups/README.md](mockups/README.md).
+Status: **Approved** (2026-12-28, APR-043). Based on PRD v0.5. One design for Android and iOS. Behaviour and accessibility: [DESIGN.md](DESIGN.md). Mockups: [mockups/README.md](mockups/README.md).
 
 ## Direction
 

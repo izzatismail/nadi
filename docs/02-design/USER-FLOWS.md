@@ -1,6 +1,6 @@
 # Nadi: User Flows
 
-Status: **Proposed**. Based on PRD v0.4. Same flows on Android and iOS. Screen details, and which rules are Proposed: [DESIGN.md](DESIGN.md).
+Status: **Approved** (2026-12-28, APR-043). Based on PRD v0.5. Same flows on Android and iOS. Screen details, and what is not yet approved: [DESIGN.md](DESIGN.md).
 
 ## 1. First launch (US-01, SET-01, SET-15)
 
