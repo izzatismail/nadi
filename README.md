@@ -10,7 +10,7 @@ Nadi is not a medical device and does not diagnose, treat, cure, or prevent any 
 ## Project
 - `android/`: Kotlin, Jetpack Compose
 - `ios/`: Swift, SwiftUI
-- `docs/`: product brief
+- `docs/`: product brief and requirements
 
 ## Feedback
 Use GitHub Issues. Issues are public: do not include health details, readings or personal information.
