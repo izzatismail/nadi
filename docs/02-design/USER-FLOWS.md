@@ -29,7 +29,10 @@ Reminder at its time (one per time)
                       2 hours after the time: counted "not recorded" until logged
 From Today (due cards): "I took all 3", or "Choose one by one" -> Dose log
 From Today (Next / Later rows): Dose log -> log early, same day
-Correct a log:  Undo on the card or row, just after logging
+Due: from its time until logged, up to midnight or 2 hours after its time, whichever is later
+                (a log after midnight belongs to the scheduled day)
+Correct a log:  Undo on the card or row, 10 s (screen reader: until leaving the screen);
+                reverses only what that action logged
                 later: Change (dose log) or Edit dose (history) -> Taken | Skipped | Not taken yet
 ```
 
@@ -43,13 +46,15 @@ Reading reminder, or "Enter reading" on Today -> entry screen with number keyboa
       outside input limits -> "Is this right?" -> Change it | Yes, save it
       save fails          -> "Could not save" -> Try again | Cancel (entries kept)
 Reminder not acted on -> repeats after 30 minutes
+Reading reminder: "Snooze 10 min", no "Skip", also with details hidden
+BP: pulse is optional
 9 pm: due BP or glucose not logged -> "Not logged yet today"
 ```
 
 ## 4. Medicines (MED-01)
 
 ```
-Medicines tab -> Add medicine: name, dose, meals, repeat (days), periods and times -> Save
+Medicines tab -> Add medicine: name, dose (optional), meals, repeat (days), periods and times -> Save
   tap a time  -> time picker -> time set and period ticked
   tap the row -> tick or untick
   missing name, no time ticked, or no chosen day -> error text, entries kept
@@ -58,12 +63,16 @@ Medicines tab -> a medicine -> Edit -> Save changes | Delete (flow 7)
 
 After an edit or add:
 - A dose already logged stays logged; no second reminder that day. Past records keep the name and dose.
-- A dose not yet logged today follows the new time. If that time has already passed, it is not due and not counted (Proposed).
+- A dose not yet logged today follows a new time that is still ahead.
+- A changed time that has already passed today: today's dose keeps the old time; the change starts on the next scheduled day. Past days are never recalculated.
+- A new medicine or time starts at its next time still ahead. Reading times follow the same rules.
 
 ## 5. Appointments (US-04, APT-01 to APT-04)
 
 ```
 Appointments -> Add appointment -> Save -> reminders 1 day and 3 hours before
+                 date but no time -> one reminder, 9:00 am the day before
+                 a reminder time already passed is not sent
 Appointments -> upcoming appointment -> Save changes | Delete (flow 7)
 Appointments -> past appointment -> Attended | Missed, next date and time (optional) -> Save
                                  -> Edit this appointment | Delete appointment (flow 7)
@@ -88,7 +97,7 @@ Delete -> item hidden at once, snackbar with Undo
   app closed meanwhile -> erased by the next launch
 ```
 
-Dose Undo (flow 2) is on the dose card and is separate from this snackbar.
+Dose Undo (flow 2) is on the dose card. Changing a dose log is not a deletion, so these rules do not apply to it.
 
 ## 8. Settings
 

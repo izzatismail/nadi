@@ -80,7 +80,9 @@ Penpot library components (on the `Components` page): `button/primary`, `button/
 | Reading field | Label, large value, unit | idle, active, empty. An input-limit problem is shown by the dialog, with no red border |
 | Number keyboard | The phone's own, not a Nadi component. The mockups show an illustration | with a decimal key for glucose and weight |
 | Text input | Label above, 56 high | empty, filled, focused, error |
-| Card | Radius 20 or 24 | plain, due (teal border), just logged (summary and Undo, no border), completed, warning |
+| Bottom bar | Fixed bar with a 1 px `divider` line and the main button; drawn in place | at the bottom; above the keyboard. At large text there is no fixed bar: the button scrolls with the form |
+| Chart legend | Round teal marker and square grey marker, each with a `text-secondary` label | same on week and month |
+| Card | Radius 20 or 24 | plain, due (teal border, medicines and readings), just logged (summary and Undo, no border), completed, warning |
 | List row | Title, detail, chevron, icon or status | default; done (tick and chevron); Next or Later (surface-variant) |
 | Tab bar | Four tabs, icon and label. Widths at 390 wide: 78, 92, 96, 116 | one selected; two rows at large text |
 | Snackbar | Message and Undo button | shown, hidden |

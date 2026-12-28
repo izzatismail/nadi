@@ -29,8 +29,16 @@ These are design choices. They are not approval of the mockups and they do not c
 | The phone's own keyboard for numbers | No in-app keypad. |
 | Tab label "Appointments" | It fits at normal text size. |
 | Sample names "Aminah" and "Dr. Farah" | Used in mockups only. |
+| A time changed to one already passed today, item not logged | Today's item keeps the old time; the change starts on the next scheduled day. Past days are never recalculated. A new medicine or time starts at its next time still ahead. Readings follow the same rule. |
+| Dose text | Optional. |
+| Dose Undo | 10 seconds; with a screen reader, until the user leaves the screen. Reverses only the doses logged by that action. |
+| Due window and early logging | A dose is due from its time until logged, up to midnight or 2 hours after its time, whichever is later. Early logging only from the dose log, same day. |
+| Reading reminders | Repeat after 30 minutes, "Snooze 10 min", no "Skip", also when details are hidden. |
+| Pulse in blood pressure entry | Optional. |
+| Appointment with a date but no time | One reminder at 9:00 am the day before. A reminder time already passed is not sent. |
+| Hidden details | Include appointment details, and stay hidden until the user chooses to show them. |
 
-The "per medicine" times rule is more specific than MED-01 ("each editable"). Several decisions above also need PRD wording. Changing the PRD needs approval.
+The "per medicine" times rule is more specific than MED-01 ("each editable"). Several decisions above, including the eight from the second review, also need PRD wording. Changing the PRD needs approval.
 
 ## Navigation
 
@@ -55,52 +63,67 @@ Dark theme is drawn for home-due, home-notifications-off, add-reading-glucose, s
 ## Behaviour
 
 ### Today
-- One card per reminder time, titled by period ("Morning medicines") with the time.
+- One card per reminder time, titled by period ("Morning medicines") with the time. Due cards, for medicines and readings, have a teal border.
 - Due items first, then completed items, then later items. Only today is shown (SET-06).
 - "I took all 3" logs every medicine on the card. A card with one medicine says "I took it". "Choose one by one" or "Skip or snooze" opens the dose log.
 - Completed rows have a chevron. A dose row opens its dose log; a reading row opens Edit reading.
+- When a medicine time and a reading time match before they are due, each has its own "Next" or "Later" row.
 - With notifications off, a card at the top says reminders will not appear and opens the phone's settings.
 
-### When something is due (Proposed)
-- An item is due from its time until it is logged, up to midnight. Only due items get a card with a logging button.
-- Before its time, an item is a "Next:" or "Later:" row on a tinted surface.
+### When something is due
+- A dose is due from its time until it is logged, up to midnight or 2 hours after its time, whichever is later. A log made after midnight belongs to the scheduled day. No board shows a dose still due after midnight.
+- Proposed: a reading is due from its time until it is logged, up to midnight.
+- Only due items get a card with a logging button. Before its time, an item is a "Next:" or "Later:" row on a tinted surface.
 - A dose can be logged early only from the dose log opened from such a row, on the same day. Due cards and notifications never log a future dose.
 - A reading can be entered at any time.
 
 ### Correcting a dose
-- After "I took it", "I took all" or "I skipped it", Undo appears in place on the dose card (home-just-taken) or on the dose row in the dose log (dose-log-just-taken). It is not a snackbar, so it does not affect the delete Undo (DEL-01, DEL-09).
-- Proposed: Undo stays 10 seconds; with a screen reader on, until the user leaves the screen. Each new log gets its own Undo. After that, the card moves to "Done today".
+- After "I took it", "I took all" or "I skipped it", Undo appears in place on the dose card (home-just-taken) or on the dose row in the dose log (dose-log-just-taken).
+- Undo stays 10 seconds; with a screen reader on, until the user leaves the screen. It reverses only the doses logged by that action. Each new log gets its own Undo. After that, the card moves to "Done today".
 - Later, "Change" in the dose log, or Edit dose in history, offers Taken, Skipped and **Not taken yet**. "Not taken yet" removes the log.
-- After Undo or "Not taken yet", reminder times still ahead fire as usual (MED-02). Times already passed are not sent again. Without a new log the dose is counted "not recorded" 2 hours after its time (SUM-03). This reminder and summary effect is Proposed.
+- Undo and "Not taken yet" are changes, not deletions. The delete snackbar and erase rules (DEL-01 to DEL-10) do not apply to them.
+- Proposed: after Undo or "Not taken yet", reminder times still ahead fire as usual (MED-02), times already passed are not sent again, and without a new log the dose is counted "not recorded" 2 hours after its time (SUM-03).
 
-### Editing and adding medicines
+### Editing and adding medicines and reading times
 - A dose already logged stays logged when its time changes, and no second reminder is sent for it that day.
-- Past records keep the medicine name and dose as they were when logged.
-- A dose not yet logged today follows the new time. Proposed: if the new or added time has already passed today, that dose is not due, sends no reminder and is not counted.
+- Past records keep the medicine name and dose as they were when logged. Past days are never recalculated.
+- A dose not logged today follows a new time that is still ahead.
+- If the new time has already passed today and the dose is not logged, today's dose keeps the old time and the change starts on the next scheduled day.
+- A new medicine or a new time starts at its next time still ahead.
+- Reading reminder times follow the same rules.
 
-### Form checks (Proposed)
-- A medicine needs a name, at least one ticked time of day, and, with "Chosen days", at least one day. Errors are shown as text under the field or group, and the form keeps what was entered.
-- Whether dose text is required, and whether pulse is optional in blood pressure entry, is not stated in the PRD (see gaps).
+### Form checks
+- Dose text is optional. Pulse is optional in blood pressure entry.
+- Proposed: a medicine needs a name, at least one ticked time of day, and, with "Chosen days", at least one day. Errors are shown as text under the field or group, and the form keeps what was entered.
+
+### Main button on forms
+- At normal text size the main button stays fixed at the bottom of the screen, and the form scrolls behind it. With the keyboard open, the button sits directly above the keyboard.
+- At large text sizes the button scrolls with the form.
+- On iOS, the number pad has a "Done" button above it that closes it. It belongs to the keyboard, so the main button sits above it.
+- Other buttons, such as "Delete medicine", are the last item of the scrolling form.
+- Boards taller than 844 show the whole scrolling form with the fixed bar at the end.
 
 ### Setup
-- Hiding details is asked once, before the notification permission (Step 4 of 5). "Skip" hides details. Settings can change it.
+- Hiding details is asked once, before the notification permission (Step 4 of 5). "Skip" hides details. Details stay hidden until the user chooses to show them, in this step or in Settings.
 - After the test reminder, "I can't see it" opens a screen with what to check, the phone's settings, "Send it again" and "Continue without reminders" (Proposed).
 
 ### Notifications
 - A notification has "I took all 3" or "I took it" only when it names every medicine that the button would log. It logs only doses not already logged, and the 30-minute repeat names them again.
 - With details hidden, or when not every medicine can be named in the space the system gives, there is no such button. Tapping opens the dose log (truncation rule Proposed).
-- Reading reminders repeat after 30 minutes like medicine reminders (MED-05). Proposed: they offer "Snooze 10 min" and no "Skip".
-- With details hidden, a dose or reading reminder keeps "Snooze 10 min" (Proposed).
+- Reading reminders repeat after 30 minutes like medicine reminders (MED-05). They offer "Snooze 10 min" and no "Skip", also when details are hidden.
+- Hidden details cover medicine names, readings and appointment details.
+- With details hidden, a dose reminder keeps "Snooze 10 min" (Proposed).
 
 ### Reading entry
 - The phone's own number keyboard, with a decimal key for glucose and weight. It opens with the screen (REC-02). The keyboard in the mockups is an illustration.
-- Blood pressure moves from upper to lower to pulse by itself (REC-03). Proposed: it moves on when the number cannot take another digit within the input limits (OI-9). Tapping a field always moves there.
-- The "Is this right?" dialog shows only the entered values. No limits are set or shown (OI-9).
+- Blood pressure moves from upper to lower to pulse by itself (REC-03). Proposed: it moves on when the number cannot take another digit within the input limits (OI-9). Tapping a field always moves there. Pulse can be left empty.
+- The "Is this right?" dialog shows only the entered values. No limits are set or shown (OI-9). The "828" on add-reading-bp-confirm is an example of a typing error, not a limit.
 - If saving fails, the values, tags and note stay on the screen behind the dialog.
 - Date and time are filled with now and can be changed (REC-08).
 
 ### Appointments
 - After a visit, neither "Attended" nor "Missed" is selected. The next appointment has a date and an optional time. A past appointment can be edited or deleted.
+- An appointment with a date but no time gets one reminder, at 9:00 am the day before. A reminder time already passed is not sent.
 - Proposed: saving with neither selected keeps "Not marked".
 
 ### Delete and undo
@@ -109,6 +132,7 @@ Dark theme is drawn for home-due, home-notifications-off, add-reading-glucose, s
 - A new delete replaces it (DEL-09).
 
 ### Summaries
+- The week view has one row for each of the 7 days, newest first.
 - Week starts on Monday (Proposed). Charts use one teal and one grey series, with different point shapes. Gridlines are at even steps (50, 100, 150). Missing days are gaps, not zeros.
 - Blood pressure shows "Not recorded" as a number of days (SUM-03). The same applies to other tracked readings (SUM-03b); only the blood pressure card is drawn with it.
 - "Highest" and "lowest" blood pressure are taken separately for upper and lower values (Proposed).
@@ -125,7 +149,7 @@ Dark theme is drawn for home-due, home-notifications-off, add-reading-glucose, s
 ### Large text (NFR-04)
 - All text follows the system size. Nothing is truncated.
 - Side-by-side items stack: chips, reading fields, the tick and time button, buttons beside text.
-- Buttons grow in height and wrap. Screens scroll.
+- Buttons grow in height and wrap. Screens scroll. The main button of a form scrolls with the form.
 - In reading entry the keyboard stays at the bottom and the focused field scrolls to sit directly above it. Save is reached by scrolling or by closing the keyboard.
 - The tab bar becomes two rows of two. This is a custom bar on both platforms.
 - Drawn at 200% only. Larger iOS accessibility sizes are not drawn and must be tested.
@@ -151,7 +175,7 @@ Only what the operating system owns differs.
 | Status bar | System | System |
 | Back | System back gesture or button, plus the arrow | Edge swipe, plus the arrow |
 | Keyboard for text fields | System | System |
-| Keyboard for numbers | System numeric keyboard | System number or decimal pad. It has no "Next" key, so moving on relies on auto-advance or a tap |
+| Keyboard for numbers | System numeric keyboard | System number or decimal pad, with a "Done" button above it that closes it. It has no "Next" key, so moving on relies on auto-advance or a tap |
 | Date and time pickers | System (Material) | System (wheel or compact). The picker image is illustrative only |
 | Notification permission | System prompt where the OS version requires it | System prompt |
 | Notifications and actions | System style; actions shown on the notification | System style; actions appear when the notification is expanded |
@@ -161,7 +185,7 @@ Only what the operating system owns differs.
 
 Checked against Material and Human Interface Guidelines conventions from general knowledge only; their pages were not re-read for this draft. Choices that depart from a platform's usual control, kept so both match: the Undo snackbar on iOS (required by DEL-01), tick boxes instead of switches, and the two-row tab bar at large sizes.
 
-Platform limits that may affect the design are **Unverified**: exact alarm and battery settings on Android (may need an extra setup step), a limit on pending local notifications on iOS, how many medicine names a notification shows before it is cut off, and the height of each system keyboard (a taller one may hide Save until the user scrolls).
+Platform limits that may affect the design are **Unverified**: exact alarm and battery settings on Android (may need an extra setup step), a limit on pending local notifications on iOS, how many medicine names a notification shows before it is cut off, and the height of each system keyboard (a taller one leaves less of the form visible above the fixed Save button).
 
 ## Traceability
 
@@ -203,7 +227,7 @@ Platform limits that may affect the design are **Unverified**: exact alarm and b
 | APT-02 | Two appointment notifications |
 | APT-03 | appointment-follow-up, list status |
 | APT-04 | summary-month |
-| SUM-01 | summary-week (day rows below the chart, scrolling) |
+| SUM-01 | summary-week (7 day rows below the chart, scrolling) |
 | SUM-02 | summary-month |
 | SUM-03, SUM-03a | Dose counts and "Not recorded" days on summaries; edit-dose replaces "not recorded" |
 | SUM-03b | Midnight rule: no UI |
@@ -225,20 +249,19 @@ Platform limits that may affect the design are **Unverified**: exact alarm and b
 | NFR-03, NFR-04, NFR-05 | Accessibility section; large-text mockups |
 | NFR-07 | BP notification opens straight to entry, with Save above the keyboard at normal text size (to be tested on phones) |
 
-## PRD gaps (not filled here)
+## PRD gaps and open items (settle before build)
 
 1. Input-error limits (OI-9).
 2. Privacy notice text, and the feedback address and email draft text (OI-35).
-3. Whether dose text is required.
-4. Whether pulse is optional in blood pressure entry.
-5. How snooze interacts with the fixed 30-minute repeat.
-6. A next appointment recorded with a date but no time: whether it gets reminders.
-7. Appointment added less than 1 day or 3 hours ahead.
-8. Changing language or name after setup (drawn in Settings, Proposed).
-9. What the app does if its encrypted data cannot be opened. No screen is drawn.
-10. Whether a name or at least one reading is required in setup.
-11. Time zone changes.
+3. Which scheduled reading an entry satisfies, and whether "not recorded" counts days or scheduled readings.
+4. The maximum number of names in a notification before the "Taken" button is dropped (test on phones).
+5. How "Snooze 10 min" interacts with the fixed 30-minute repeat.
+6. Whether the notes and tags of REC-06 apply to edit dose.
+7. Changing language or name after setup (drawn in Settings, Proposed).
+8. What the app does if its encrypted data cannot be opened. No screen is drawn.
+9. Whether a name or at least one reading is required in setup.
+10. Time zone changes.
 
 ## Proposed items (need a yes or no)
 
-Tabs; greeting; "Choose one by one" and "Skip or snooze"; "I skipped it"; dose log "Change"; due and early-logging rules; dose Undo duration; reminders after Undo; a passed time on a new or changed medicine; form checks; hide-details wording; "I can see it" and "I can't see it" screens; "Not now" on the permission screen; reading reminder snooze; no button on a cut-off notification; blood pressure auto-advance; follow-up saved unmarked; all records screen and its filters; choose-reading list; home empty, later, all-done and loading states; save error dialog; "Keep my data" as the main button on delete all; 12-hour display following the phone; week starting Monday; the error colour.
+Tabs; greeting; "Choose one by one" and "Skip or snooze"; "I skipped it"; dose log "Change"; how long a reading stays due; reminders after Undo; form checks other than the two optional fields; hide-details wording; "I can see it" and "I can't see it" screens; "Not now" on the permission screen; snooze on a hidden dose reminder; no button on a cut-off notification; blood pressure auto-advance; follow-up saved unmarked; all records screen and its filters; choose-reading list; home empty, later, all-done and loading states; save error dialog; "Keep my data" as the main button on delete all; 12-hour display following the phone; week starting Monday; the error colour.

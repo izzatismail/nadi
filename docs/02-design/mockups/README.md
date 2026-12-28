@@ -5,7 +5,19 @@ Status: **the lighter teal (teal2, `#367C80`) is the chosen colour. No mockup is
 Shared by Android and iOS, 390 wide (844 high; taller where the image shows a whole scrolling screen). Penpot file ID `f58314f6-2d68-802a-8009-29f5a1de0c9e`.
 Tokens and styles: [DESIGN-SYSTEM.md](../DESIGN-SYSTEM.md).
 
-All images were exported on 2026-12-28 with the chosen font, after the TASK-012 design fix pass.
+**Some local images are out of date.** The boards below changed in Penpot after the last export. They were not re-exported, because Penpot rendered in a fallback font and no image in a fallback font is saved. Their files and checksums below are the earlier versions. Re-export them after Penpot has been reloaded with the font showing correctly, check the text layout, and update the checksums.
+
+| Page | Changed boards (file names without `-teal2-<theme>.png`) |
+|---|---|
+| 1 Setup | setup-hide-details-default |
+| 2 Today | home-due, home-just-taken, home-later |
+| 3 Readings | add-reading-bp, add-reading-bp-confirm, add-reading-glucose-filled, add-reading-pulse-filled, add-reading-weight-filled, edit-reading-default |
+| 4 Medicines | add-medicine, add-medicine-error, add-medicine-error-schedule, add-medicine-chosen-days, add-medicine-time-picker, edit-medicine-default |
+| 5 Summary | summary-week, summary-month-data |
+| 8 Notifications | notifications-hidden-details |
+| 9 Large text and dark | home-due-bm-large-text, home-due (dark), add-reading-glucose-filled (dark), summary-month-data (dark) |
+
+All other images were exported on 2026-12-28 with the chosen font.
 
 ## Penpot pages
 
