@@ -1,6 +1,6 @@
 # Nadi: Product Requirements
 
-Version 0.4. Status: **Approved** (2026-12-28). One document for Android and iOS.
+Version 0.5. Status: **Approved** (2026-12-28). One document for Android and iOS.
 Source: [project brief](../00-overview/PROJECT-BRIEF.md) and later product owner decisions. Where they differ, this PRD applies (section 10).
 
 ## How to read
@@ -69,7 +69,7 @@ All apply to both platforms. Test with sample data only.
 
 | ID | Criterion | Basis |
 |---|---|---|
-| SET-01 | Setup asks one question per screen: language; name; medicines (can skip) with times; readings to track; notification permission. No account or caregiver question. Target: about 2 minutes, not counting the privacy notice. | Approved (no caregiver question and timing scope: Inferred) |
+| SET-01 | Setup asks one question per screen: language; name; medicines (can skip) with times; readings to track; whether to hide medicine names and other health details in notifications (MED-06); notification permission. No account or caregiver question. Target: about 2 minutes, not counting the privacy notice. | Approved (no caregiver question and timing scope: Inferred) |
 | SET-02 | After notification permission is allowed, setup sends a test reminder that appears on the phone. | Approved |
 | SET-03 | Every screen and notification is available in English and Bahasa Malaysia. | Approved |
 | SET-04 | Setup, tracking, reminders and summaries work with no network and no account. | Approved |
@@ -91,12 +91,17 @@ All apply to both platforms. Test with sample data only.
 | ID | Criterion | Basis |
 |---|---|---|
 | MED-01 | The patient can add, edit and delete medicines. A medicine has a name, dose text and meal relation, repeats daily or on chosen weekdays, and is timed as Morning, Afternoon or Night, with default clock times of 08:00, 14:00 and 20:00, each editable. The meal relation is before meal, after meal or any time. | Approved |
-| MED-02 | A reminder appears at the scheduled time and again 30 minutes later if the item is not logged. The delay is fixed. | Approved |
+| MED-01a | Changing a time on a medicine applies to that medicine only, and changing a reading's time applies to that reading only. New medicines start with the default times. | Approved |
+| MED-01b | A new or changed schedule applies from the next scheduled time still ahead. If a dose or reading is not logged and its new time has already passed today, today's keeps its old time and the change starts on the next scheduled day. Past days are not recalculated. | Approved |
+| MED-01c | A medicine needs a name, at least one time of day and, if it repeats on chosen weekdays, at least one day. Dose text is optional. | Approved |
+| MED-02 | A reminder appears at the scheduled time and again 30 minutes later if the item is not logged. The delay is fixed. No reminder is sent for an item already logged. A dose already logged stays logged if its time is changed, and no second reminder is sent for it that day. | Approved |
 | MED-03 | Medicines due at the same time produce one grouped reminder. | Approved |
-| MED-04 | A dose can be marked taken, skipped or snoozed for 10 minutes. "Taken" can be marked from the notification. Skipped counts as logged. | Approved |
-| MED-05 | The patient chooses readings to track and is reminded of them in the same way. | Approved |
+| MED-04 | A dose can be marked taken, skipped or snoozed for 10 minutes. "Taken" can be marked from the notification only when the notification names every medicine it would log, and it logs only doses not already logged. When details are hidden (MED-06), or not every medicine is named, there is no "Taken" button. Tapping a medicine reminder opens the dose log. Skipped counts as logged. | Approved |
+| MED-04a | After doses are marked taken or skipped in the app, Undo is offered in place, on the dose card or row, for 10 seconds; with a screen reader on, until the user leaves the screen. It reverses only the doses logged by that action. Later, a logged dose can be changed to taken, skipped or "Not taken yet" (shown as "Not recorded" for a past day). Undo and "Not taken yet" return the dose to not logged: only reminder times still ahead are sent (MED-02), and SUM-03 applies. These are changes, not deletions: DAT-02 applies, and the delete snackbar and erase rules (DEL-01 to DEL-10) do not. | Approved |
+| MED-04b | A dose is due from its time until logged, up to midnight or 2 hours after its time, whichever is later. It can be logged earlier on the same day only from the dose log; due cards and notifications never log a future dose. | Approved |
+| MED-05 | The patient chooses readings to track and is reminded of them in the same way. Reading reminders repeat after 30 minutes and can be snoozed for 10 minutes. A reading cannot be marked skipped. | Approved |
 | MED-05a | Each tracked reading has one or more times, daily or on chosen weekdays, editable. Default times are the same as for medicines. | Approved |
-| MED-06 | A setting hides medicine names and other health details in notifications, so the lock screen shows only a general reminder. | Approved |
+| MED-06 | A setting, also asked once during setup, hides medicine names and other health details, including appointment details, in notifications, so the lock screen shows only a general reminder. Details stay hidden until the user chooses to show them, including when the question is skipped. | Approved |
 | MED-07 | At 9 pm phone time, a local reminder appears if a tracked BP or glucose reading that is due that day, and whose scheduled time has passed, is not logged. It goes to the patient and works offline. | Approved (only tracked and due readings, and only those whose time has passed: Inferred) |
 
 ### Records
@@ -105,7 +110,7 @@ All apply to both platforms. Test with sample data only.
 |---|---|---|
 | REC-01 | BP (mmHg), glucose (mmol/L), pulse (beats per minute) and weight (kg) can be entered manually. | Approved |
 | REC-02 | Tapping a reading reminder opens the number pad for that reading. | Approved |
-| REC-03 | In BP entry the cursor moves from systolic to diastolic to pulse without extra taps. | Approved |
+| REC-03 | In BP entry the cursor moves from systolic to diastolic to pulse without extra taps. Pulse is optional. | Approved |
 | REC-04 | A value outside the input-error limits prompts "Is this right?"; the user can confirm or correct it. The limits are wide, catch typing errors only and make no health judgement. They are listed and approved before build (OI-9). | Approved (limit values: not decided) |
 | REC-05 | A glucose reading is tagged fasting, before meal or after meal. | Approved |
 | REC-06 | Every record takes an optional note and these one-tap tags: Dizzy, Headache, Just exercised, Ran out of medicine. There are no custom tags. | Approved |
@@ -117,7 +122,7 @@ All apply to both platforms. Test with sample data only.
 | ID | Criterion | Basis |
 |---|---|---|
 | APT-01 | The patient can add an appointment with date, time, clinic or hospital, doctor and note. | Approved |
-| APT-02 | Reminders fire 1 day and 3 hours before, with no network. | Approved |
+| APT-02 | Reminders fire 1 day and 3 hours before, with no network. A reminder whose time has already passed is not sent. An appointment with a date but no time gets one reminder, at 9:00 am the day before. | Approved |
 | APT-03 | Afterwards it can be marked attended or missed, and the next appointment date recorded. | Approved |
 | APT-04 | The monthly summary lists that month's appointments. | Approved (listing as the form of the link: Inferred) |
 
@@ -127,7 +132,7 @@ All apply to both platforms. Test with sample data only.
 |---|---|---|
 | SUM-01 | A weekly view shows the week day by day. | Approved |
 | SUM-02 | A monthly view shows a calendar of logging days, charts and averages. | Approved |
-| SUM-03 | Summaries show doses taken, skipped and not recorded. A dose is not recorded if it is neither taken nor skipped 2 hours after its time; a BP or glucose reading, if not logged by the end of the day. | Approved |
+| SUM-03 | Summaries show doses taken, skipped and not recorded. A dose is not recorded if it is neither taken nor skipped 2 hours after its time; a BP or glucose reading, if not logged by the end of the day. Only doses and readings that were scheduled under MED-01b are counted. | Approved |
 | SUM-03a | A later log or back-dated entry replaces "not recorded". | Inferred |
 | SUM-03b | The end of the day is midnight, phone time: a reading counts as "not recorded" only after it. Pulse and weight follow the same "not recorded" rule as BP and glucose. | Inferred |
 | SUM-03c | Past doses of a medicine that is hidden while Undo is available stay in summaries. | Inferred |
@@ -244,7 +249,7 @@ Actions are Approved unless marked.
 | Doses "taken, missed, not recorded" | "Taken, skipped, not recorded" |
 | Delays adjustable | Fixed |
 | PDF export | After Phase 1 feedback |
-| Not covered | Open-source release with no public APK, undo and erase, backup exclusion, feedback channels, no tracking |
+| Not covered | Open-source release with no public APK, undo and erase, backup exclusion, feedback channels, no tracking, rules for schedule changes, due times, dose corrections and notification details (0.5) |
 
 ## Main risks
 
