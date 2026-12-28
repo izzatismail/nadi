@@ -7,21 +7,6 @@ Tokens and styles: [DESIGN-SYSTEM.md](../DESIGN-SYSTEM.md).
 
 All images listed below were exported on 2026-12-28 with the chosen font.
 
-Out of date (the Penpot board was edited after the image was exported; export again):
-
-| File | Board ID | Change |
-|---|---|---|
-| `mobile/summary-week-teal2-light.png` | `fd42962c-78f9-80dc-8009-2a15d3948982` | "Not recorded" on one line; "All records" fully above the tab bar |
-| `mobile/summary-month-data-teal2-light.png` | `fd42962c-78f9-80dc-8009-2a15d3d7d546` | "Medicine doses" and "Glucose" card text aligned with the other cards |
-| `mobile/summary-month-data-teal2-dark.png` | `fd42962c-78f9-80dc-8009-2a15e479a92e` | Same as the light image |
-| `mobile/add-reading-bp-teal2-light.png` | `fd42962c-78f9-80dc-8009-2a15c59488b8` | Date and time line now 600 weight |
-| `mobile/error-save-failed-teal2-light.png` | `fd42962c-78f9-80dc-8009-2a15c6d9e644` | Date and time line now 600 weight |
-| `mobile/add-reading-bp-bm-large-text-teal2-light.png` | `fd42962c-78f9-80dc-8009-2a15e3d7fe47` | Date and time line now 600 weight |
-| `mobile/add-reading-glucose-filled-teal2-light.png` | `fd42962c-78f9-80dc-8009-2a15c5dc9c18` | Tighter form spacing, so the note field visibly continues behind the Save bar |
-| `mobile/add-reading-glucose-filled-teal2-dark.png` | `fd42962c-78f9-80dc-8009-2a15e43f0284` | Same as the light image |
-
-The SHA-256 values in the screen tables are those of the images exported before these edits.
-
 ## Penpot pages
 
 Screens are laid out in flow order, left to right then top to bottom. The Components page holds the components, colour tokens, text styles and usage notes.
@@ -81,9 +66,9 @@ Bahasa Malaysia text in the large-text images is a draft translation. Those imag
 | File | Screen | State | Theme | Requirements | Board ID | SHA-256 |
 |---|---|---|---|---|---|---|
 | `mobile/add-reading-choose-teal2-light.png` | add-reading | choose | light | REC-01 | `fd42962c-78f9-80dc-8009-2a15c5711698` | `ceca9f9078c4292b93d3de1cdd7ecbc8ce37b22c747a682aa35d0b29c58d13c5` |
-| `mobile/add-reading-bp-teal2-light.png` | Add blood pressure | entry in progress | light | REC-01, REC-02, REC-03, REC-06, REC-08 | `fd42962c-78f9-80dc-8009-2a15c59488b8` | `15ca6373ed81fc46f45516e42a058da1994e480185492f6622b99c917d1e0515` |
+| `mobile/add-reading-bp-teal2-light.png` | Add blood pressure | entry in progress | light | REC-01, REC-02, REC-03, REC-06, REC-08 | `fd42962c-78f9-80dc-8009-2a15c59488b8` | `94989d7e75ee7f9ca1ae78fff061755083016c43e43b9729d5715af98aebadd1` |
 | `mobile/add-reading-bp-confirm-teal2-light.png` | add-reading-bp | confirm | light | REC-04 | `fd42962c-78f9-80dc-8009-2a15c5b717c5` | `18accb0822a2800feaae62d1fa84e056bb0061e9ecc77916041aedf58c3cefb0` |
-| `mobile/add-reading-glucose-filled-teal2-light.png` | add-reading-glucose | filled | light | REC-01, REC-05, REC-06 | `fd42962c-78f9-80dc-8009-2a15c5dc9c18` | `2a9839e8f9a6085b073292a0bbafab4b879dfd37b8b1532e72a3a2af60dd99e0` |
+| `mobile/add-reading-glucose-filled-teal2-light.png` | add-reading-glucose | filled | light | REC-01, REC-05, REC-06 | `fd42962c-78f9-80dc-8009-2a15c5dc9c18` | `e8a685f32a8cad632702a60fd20bed3260fab6469e1478a38105fe1b0af69039` |
 | `mobile/add-reading-pulse-filled-teal2-light.png` | add-reading-pulse | filled | light | REC-01, REC-06 | `fd42962c-78f9-80dc-8009-2a15c5fd8aaf` | `4de3d4ce032864cb9d7cb4763627bef2d0f84df34733bf92775c6512329581c8` |
 | `mobile/add-reading-weight-filled-teal2-light.png` | add-reading-weight | filled | light | REC-01, REC-06 | `fd42962c-78f9-80dc-8009-2a15c61d30bb` | `26b82453266ca3a9ec78b18567791e2b85459d1a7f1af09446b289a4d4ddce91` |
 | `mobile/history-default-teal2-light.png` | history | default | light | REC-07, REC-08, SUM-06 | `fd42962c-78f9-80dc-8009-2a15c63e2ce7` | `3597856d7102fece5e9db0c8a8ff6f1ce2660ebfcc99c2cbdfcbf96933b7467a` |
@@ -91,7 +76,7 @@ Bahasa Malaysia text in the large-text images is a draft translation. Those imag
 | `mobile/history-deleted-undo-teal2-light.png` | history | deleted-undo | light | DEL-01, DEL-02, DEL-09 | `fd42962c-78f9-80dc-8009-2a15c689b0a2` | `4ae4e90a88887e98fc1f03fd5041b2195da39bdc2499718b2cfb4f89994d03c4` |
 | `mobile/edit-reading-default-teal2-light.png` | edit-reading | default | light | REC-08, DEL-01 | `fd42962c-78f9-80dc-8009-2a15c6a868ee` | `64760669f1870c83bb4b2f5e74af7311eb9dc5a699b4cbfbb5389ea5fe5a6cb6` |
 | `mobile/edit-dose-default-teal2-light.png` | edit-dose | default | light | MED-04, SUM-03a | `fd42962c-78f9-80dc-8009-2a15c6c558f4` | `e058770a07d0943d3dfdabd626a1f00c705546fb0fa089b6188efe9e6227737b` |
-| `mobile/error-save-failed-teal2-light.png` | error-save | failed | light | Proposed | `fd42962c-78f9-80dc-8009-2a15c6d9e644` | `8cd481d584b92eb3765eb5d5f5c7e0eb8d4def7a92cfd24ee274059ed21066df` |
+| `mobile/error-save-failed-teal2-light.png` | error-save | failed | light | Proposed | `fd42962c-78f9-80dc-8009-2a15c6d9e644` | `83bcd36bf4aab5f7cd5b8c4d16e591714d0312212d9fff4d8f59936d5397741d` |
 
 ### 4 Medicines
 
@@ -111,8 +96,8 @@ Bahasa Malaysia text in the large-text images is a draft translation. Those imag
 
 | File | Screen | State | Theme | Requirements | Board ID | SHA-256 |
 |---|---|---|---|---|---|---|
-| `mobile/summary-week-teal2-light.png` | Summary (week) | with data, one day without a reading | light | SUM-01, SUM-03, SUM-04, SUM-05, SUM-06, REC-07 | `fd42962c-78f9-80dc-8009-2a15d3948982` | `38836e963727113280ea6ee1d18eedbb0eadd98ca2905e247ed5481cd6451c27` |
-| `mobile/summary-month-data-teal2-light.png` | summary-month | data | light | SUM-02, SUM-03, SUM-04, SUM-05, APT-04 | `fd42962c-78f9-80dc-8009-2a15d3d7d546` | `d6aa84899348f810c29194776115fa5925289c45ebcf8278abdd94f6a7b799fe` |
+| `mobile/summary-week-teal2-light.png` | Summary (week) | with data, one day without a reading | light | SUM-01, SUM-03, SUM-04, SUM-05, SUM-06, REC-07 | `fd42962c-78f9-80dc-8009-2a15d3948982` | `fdca8b4b52fb3fb96a22c6d1b63f16866c10091746e6d9c7db6b4526b33bb6cf` |
+| `mobile/summary-month-data-teal2-light.png` | summary-month | data | light | SUM-02, SUM-03, SUM-04, SUM-05, APT-04 | `fd42962c-78f9-80dc-8009-2a15d3d7d546` | `1a4168524a07aaf8ad2e65b3cb1e0cb0891221480367df8558e0e9a4ccf9cc32` |
 | `mobile/summary-empty-teal2-light.png` | summary | empty | light | SUM-01, SUM-02 | `fd42962c-78f9-80dc-8009-2a15d42d2a88` | `2ae164d958a7b704cd7ac9d606fc99dce3e1c1f3e0483bd3c5bf309528fdd8a4` |
 
 ### 6 Appointments
@@ -150,10 +135,10 @@ Bahasa Malaysia text in the large-text images is a draft translation. Those imag
 | `mobile/home-due-bm-large-text-teal2-light.png` | home-due-bm-large-text | due | light | SET-03, NFR-03, NFR-04 | `fd42962c-78f9-80dc-8009-2a15e373d468` | `337c4fc1694357d3ea44670a7f0bc9e8e0c5c950d7b18f7619d99333be4c3074` |
 | `mobile/setup-notice-bm-large-text-teal2-light.png` | setup-notice-bm-large-text | default | light | SET-03, SET-07a, NFR-04 | `fd42962c-78f9-80dc-8009-2a15e3a41a76` | `c364b0706c28435c500a1a5a1e2e6263851ecf39b446b8630dd9faad969c5b32` |
 | `mobile/add-medicine-bm-large-text-teal2-light.png` | add-medicine-bm-large-text | filled | light | SET-03, NFR-04 | `fd42962c-78f9-80dc-8009-2a15e3b38b7d` | `40599853d046099f12c7228bcedbb9f12931edb6349739624bc3fdadf0e75529` |
-| `mobile/add-reading-bp-bm-large-text-teal2-light.png` | add-reading-bp-bm-large-text | filled | light | SET-03, NFR-04, REC-03 | `fd42962c-78f9-80dc-8009-2a15e3d7fe47` | `091a8a2e2380626e298d0052d79b6911cf087e9ec3a503d9a8880048e596839e` |
+| `mobile/add-reading-bp-bm-large-text-teal2-light.png` | add-reading-bp-bm-large-text | filled | light | SET-03, NFR-04, REC-03 | `fd42962c-78f9-80dc-8009-2a15e3d7fe47` | `ed04fb024d775a0c64e1c0adcf86287f10a1f8b8c84756cee4e87d5e696d64cd` |
 | `mobile/add-reading-bp-bm-large-text-keyboard-teal2-light.png` | add-reading-bp-bm-large-text-keyboard | keyboard open | light | SET-03, NFR-04, REC-03 | `857ac8e5-25d5-8007-8009-2a44ed5e850a` | `0bc67a3d5532b30aaf5d06aa9e3a0482246aacfc565ffd9fcca209381aa12340` |
 | `mobile/home-due-teal2-dark.png` | Home (today) | items due | dark | SET-06, MED-03, MED-04, MED-05 | `fd42962c-78f9-80dc-8009-2a15e3fa94b0` | `9d03f1ad5df736e7929791154193839d81f5aeb6d19ace0104e8fc68e179b748` |
 | `mobile/home-notifications-off-teal2-dark.png` | home | notifications-off | dark | SET-13 | `fd42962c-78f9-80dc-8009-2a15e41bda94` | `37645262022864797b47f574dcc50c59949dbd3f5cb74eec56f4bc9716032e24` |
-| `mobile/add-reading-glucose-filled-teal2-dark.png` | add-reading-glucose | filled | dark | REC-01, REC-05, REC-06 | `fd42962c-78f9-80dc-8009-2a15e43f0284` | `34a019568a0a5905b201cd7ea330f467340ac9d9f88405fd932dff0344970592` |
-| `mobile/summary-month-data-teal2-dark.png` | summary-month | data | dark | SUM-02, SUM-05 | `fd42962c-78f9-80dc-8009-2a15e479a92e` | `1377656c34bd9cb9bdeabf41cd3e1cefa0c3dfa1296b62b51297f1d34484a33e` |
+| `mobile/add-reading-glucose-filled-teal2-dark.png` | add-reading-glucose | filled | dark | REC-01, REC-05, REC-06 | `fd42962c-78f9-80dc-8009-2a15e43f0284` | `433c5dda9bf3c9104de7c306d91525d19641b67ed77ae013b4978de9d2aec117` |
+| `mobile/summary-month-data-teal2-dark.png` | summary-month | data | dark | SUM-02, SUM-05 | `fd42962c-78f9-80dc-8009-2a15e479a92e` | `6f5955f9dff3d162113cc4779e6ea6588b8657f13efc3b08854a0a2381cade0b` |
 | `mobile/settings-default-teal2-dark.png` | settings | default | dark | MED-06, SET-09, DEL-05 | `fd42962c-78f9-80dc-8009-2a15e4d123fe` | `097807ffa1db44705c76b27ae88fda36932335a9a83eb86e17006e523228ba2c` |
