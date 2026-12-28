@@ -5,6 +5,8 @@ Status: **the lighter teal (teal2, `#367C80`) is the chosen colour. No mockup is
 Shared by Android and iOS, 390 wide (844 high; taller where the image shows a whole scrolling screen). Penpot file ID `f58314f6-2d68-802a-8009-29f5a1de0c9e`.
 Tokens and styles: [DESIGN-SYSTEM.md](../DESIGN-SYSTEM.md).
 
+**Re-export pending:** the Penpot file now has `space-title-gap` on 56 screens, but their images below still show the older spacing.
+
 ## Penpot pages
 
 Screens are laid out in flow order, left to right then top to bottom. The Components page holds the components, colour tokens, text styles and usage notes.

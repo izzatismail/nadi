@@ -64,6 +64,7 @@ Size in dp/pt; all scale with the system text size. Nothing is below 16.
 ## Spacing and shape
 
 - Screen side padding 20; card padding 16; gaps 6 to 14.
+- `space-title-gap` 24: below a large title or top-bar title, before the next item. A line directly under a title (date, subtitle) stays with it, and the 24 goes below that line.
 - Radius: inputs 12, chips and keys 14, cards 16 to 24, buttons fully rounded.
 - Touch targets at least 48 (NFR-05). Main buttons are 56 high.
 
