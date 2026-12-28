@@ -30,7 +30,30 @@ Calm and plain: warm paper background, deep teal for actions, large rounded card
 | outline | #737E7B | #7F8D88 | Input and chip borders |
 | divider | #DDD7CA | #33403C | Chart gridlines |
 
-Calculated contrast, both themes: text pairs are at least 6:1; input borders are at least 3.7:1 against their backgrounds. Gridlines are decorative.
+Calculated contrast for option 1, both themes: text pairs are at least 6:1; input borders are at least 3.7:1 against their backgrounds. Gridlines are decorative.
+
+## Colour option 2: lighter teal (teal2)
+
+Proposed. No choice has been made between option 1 (the table above) and option 2. Only the tokens below differ; all others are shared. Penpot colour groups: `teal2-light`, `teal2-dark`. The teal2 screens reuse the same components and text styles, with colour overrides.
+
+| Token | Light | Dark | Use |
+|---|---|---|---|
+| primary | #367C80 | #80C7CB | Button fills, borders, selection, chart series |
+| primary-text | #317175 | #80C7CB | Teal text on any background |
+| on-primary | #FFFFFF | #092325 | Text on primary |
+| primary-container | #DCEBEB | #1E3A3C | Selected state background |
+| on-primary-container | #123F42 | #D3ECEE | Text on selected state |
+
+Why `primary-text`: `#367C80` as small text falls below 4.5:1 on three light backgrounds. `#317175` is the same hue, darkened until all pass. The dark accent is the same hue (about 183 degrees), lightened.
+
+| Text on | #367C80 | #317175 |
+|---|---|---|
+| surface #FFFFFF | 4.83 | 5.60 |
+| bg #F6F3EC | 4.35 (fails) | 5.05 |
+| surface-variant #ECE7DC | 3.91 (fails) | 4.54 |
+| primary-container #DCEBEB | 3.94 (fails) | 4.57 |
+
+Other option 2 pairs: white on `#367C80` 4.83; light on-primary-container 9.43; dark accent on bg, surface, surface-variant and container 9.56, 8.49, 7.01, 6.35; dark on-primary 8.56. As a border or chart line (3:1 needed) `#367C80` passes.
 
 ## Text styles
 
