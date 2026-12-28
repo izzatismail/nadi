@@ -1,6 +1,6 @@
-# Nadi: Design System (draft)
+# Nadi: Design System
 
-Status: **Proposed**, first exploratory set for feedback. Based on PRD v0.4. One design for Android and iOS. Mockups: [mockups/README.md](mockups/README.md).
+Status: **Proposed**. The colour (teal2) is chosen; nothing else is approved. Based on PRD v0.4. One design for Android and iOS. Behaviour and accessibility: [DESIGN.md](DESIGN.md). Mockups: [mockups/README.md](mockups/README.md).
 
 ## Direction
 
@@ -77,24 +77,45 @@ Size in dp/pt; all scale with the system text size. Nothing is below 16.
 - Radius: inputs 12, chips and keys 14, cards 16 to 24, buttons fully rounded.
 - Touch targets at least 48 (NFR-05). Main buttons are 56 high.
 
+## Error colour
+
+| Token | Light | Dark | Use |
+|---|---|---|---|
+| error | #9B1C1C | #F4B6B0 | Form errors, the reminders-off card border, the final delete-all button. Never for readings or doses |
+
+Error text on bg and white text on an error button, light theme, both exceed 7:1. Dark pairs use `on-primary` on `error`.
+
 ## Components
 
-Penpot library components: `button/primary`, `button/secondary`, `button/text`, `chip/off`, `chip/selected`, `tab-bar/today`, `tab-bar/summary`.
+Penpot library, group `teal2`: `button-primary`, `button-secondary`, `button-text`, `button-danger`, `chip-off`, `chip-selected`, `time-button`, `tab-today`, `tab-summary`, `tab-medicines`, `tab-visits`, `snackbar`.
 
-Drawn in the screens and not yet made into components: top bar, cards, text input, time row with checkbox, reading field, keypad, statistic, chart, icons (drawn for this project, no third-party set).
+The first six teal2 screens (home-due light and dark, add-reading-bp, add-medicine, dose-log, summary-week) still use the option 1 components with colour overrides. Replacing them means removing existing shapes, which needs the product owner's permission.
 
-States shown: button default; chip off and selected; reading field idle and active; dose due and taken; time row off and on. Pressed, disabled, focus, error, empty, loading and the Undo snackbar are not designed yet.
+| Component | Make-up | States |
+|---|---|---|
+| Button | 56 high, fully rounded, grows with text | default; pressed, disabled and focus not drawn |
+| Chip | 48 high, radius 14 | off, selected (border width 2 and tint) |
+| Period row with time button | Tick box, period name, pencil and time | ticked, unticked; large text stacks |
+| Reading field | Label, large value, unit | idle, active, input-limit warning, empty |
+| Keypad | 3 columns, keys 52 to 58 high | default; decimal key for glucose and weight |
+| Text input | Label above, 56 high | empty, filled, focused, error |
+| Card | Radius 20 or 24 | plain, due (teal border), completed, warning |
+| List row | Title, detail, chevron, icon or status | default |
+| Tab bar | Four tabs, icon and label | one selected; two rows at large text |
+| Snackbar | Message and Undo button | shown, hidden |
+| Dialog | Scrim, title, text, stacked buttons | confirm, warning, error |
+| Empty state | Icon circle, heading, one line, action | used on Today, Medicines, History, Summary, Visits |
+| Loading | Placeholder blocks | Today only; local data should load at once |
 
-### Time row with time button (add medicine)
+Only the components listed for the Penpot library are reusable there; the rest are drawn in place. Icons are drawn for this project; no third-party set.
 
-Penpot component: `teal2/time-button`, inside a row with a tick box and the period name (Morning, Afternoon, Night). Basis: MED-01.
+### Time button behaviour (MED-01)
 
-- Two separate targets. Tapping the time button opens the system time picker. Tapping anywhere else on the row ticks or unticks that period.
-- The button is 48 high, with a pencil icon (drawn for this project) and the time. Ticked: `primary` border, width 2. Unticked: `outline` border, width 1. Text and icon use `primary-text` on `surface`.
-- Times are pre-filled with 08:00, 14:00 and 20:00 and shown in the phone's time format, with no "~".
-- A changed time applies to that medicine only.
-- Screen readers need two controls per row, each naming the period (Proposed).
-- Not designed yet: the unticked time tap (whether it also ticks the row), the picker, pressed and focus states, large text.
+- Two targets per row. Tapping the time button opens the system time picker; tapping elsewhere on the row ticks or unticks the period.
+- Choosing a time on an unticked period also ticks it.
+- Times are pre-filled with 08:00, 14:00 and 20:00, shown in the phone's format, with no "~".
+- A changed time applies to that medicine only. Reading reminder times (MED-05a) use the same row and apply to that reading only.
+- Ticked: `primary` border, width 2. Unticked: `outline`, width 1.
 
 ### Reading tags
 
@@ -102,4 +123,4 @@ The tags sit under the label "Anything to note? (optional)" (REC-06).
 
 ## Not yet covered
 
-Large-text and Bahasa Malaysia layout checks (NFR-04, SET-03), screen reader labels and order, dark theme beyond the home screen, and platform differences (to be listed in DESIGN.md).
+Pressed, disabled and focus states; motion; app icon and splash; dark theme for most screens; sizes above 200% text; landscape and tablets.
