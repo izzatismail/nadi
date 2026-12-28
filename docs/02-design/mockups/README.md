@@ -7,10 +7,20 @@ Tokens and styles: [DESIGN-SYSTEM.md](../DESIGN-SYSTEM.md).
 
 All images listed below were exported on 2026-12-28 with the chosen font.
 
-Known layout issues, seen in the images and not yet fixed:
+Out of date (the Penpot board was edited after the image was exported; export again):
 
-- `summary-week`: "Not recorded" on the Thursday row wraps onto two lines, and the "All records" button is partly behind the tab bar.
-- "Today, 8:05 AM" uses the regular weight on `add-reading-bp` and `error-save-failed`, and the 600 weight on `add-reading-bp-confirm` and `add-reading-glucose-filled`.
+| File | Board ID | Change |
+|---|---|---|
+| `mobile/summary-week-teal2-light.png` | `fd42962c-78f9-80dc-8009-2a15d3948982` | "Not recorded" on one line; "All records" fully above the tab bar |
+| `mobile/summary-month-data-teal2-light.png` | `fd42962c-78f9-80dc-8009-2a15d3d7d546` | "Medicine doses" and "Glucose" card text aligned with the other cards |
+| `mobile/summary-month-data-teal2-dark.png` | `fd42962c-78f9-80dc-8009-2a15e479a92e` | Same as the light image |
+| `mobile/add-reading-bp-teal2-light.png` | `fd42962c-78f9-80dc-8009-2a15c59488b8` | Date and time line now 600 weight |
+| `mobile/error-save-failed-teal2-light.png` | `fd42962c-78f9-80dc-8009-2a15c6d9e644` | Date and time line now 600 weight |
+| `mobile/add-reading-bp-bm-large-text-teal2-light.png` | `fd42962c-78f9-80dc-8009-2a15e3d7fe47` | Date and time line now 600 weight |
+| `mobile/add-reading-glucose-filled-teal2-light.png` | `fd42962c-78f9-80dc-8009-2a15c5dc9c18` | Tighter form spacing, so the note field visibly continues behind the Save bar |
+| `mobile/add-reading-glucose-filled-teal2-dark.png` | `fd42962c-78f9-80dc-8009-2a15e43f0284` | Same as the light image |
+
+The SHA-256 values in the screen tables are those of the images exported before these edits.
 
 ## Penpot pages
 
