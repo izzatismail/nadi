@@ -4,7 +4,7 @@ Status: **Proposed**. The colour (teal2) is chosen; nothing else is approved. Ba
 
 ## Direction
 
-Calm and plain: warm paper background, deep teal for actions, large rounded cards, one main action per card. No red or green for values, doses or trends (SUM-05).
+Calm and plain: warm paper background, teal for actions, large rounded cards, one main action per card. No red or green for values, doses or trends (SUM-05).
 
 ## Font
 
@@ -16,6 +16,8 @@ Calm and plain: warm paper background, deep teal for actions, large rounded card
 
 ## Colour tokens
 
+Teal2 is the chosen colour (product owner, 2026-12-28). The Penpot library colours use these names, in the groups `light` and `dark`.
+
 | Token | Light | Dark | Use |
 |---|---|---|---|
 | bg | #F6F3EC | #0F1615 | Screen background |
@@ -23,26 +25,14 @@ Calm and plain: warm paper background, deep teal for actions, large rounded card
 | surface-variant | #ECE7DC | #26312E | Logged or later items |
 | text | #17211F | #F1EEE6 | Main text |
 | text-secondary | #46524F | #BAC5C1 | Supporting text, second chart series |
-| primary | #0B5F5A | #82D3C8 | Buttons, links, selection, first chart series |
-| on-primary | #FFFFFF | #052724 | Text on primary |
-| primary-container | #DAECE9 | #1E3E3A | Selected state background |
-| on-primary-container | #063B38 | #CFF0EB | Text on selected state |
-| outline | #737E7B | #7F8D88 | Input and chip borders |
-| divider | #DDD7CA | #33403C | Chart gridlines |
-
-Calculated contrast for option 1, both themes: text pairs are at least 6:1; input borders are at least 3.7:1 against their backgrounds. Gridlines are decorative.
-
-## Colour option 2: lighter teal (teal2)
-
-**Chosen colour** (product owner, 2026-12-28). Option 1 (the table above) is kept for reference. Only the tokens below differ; all others are shared. Penpot colour groups: `teal2-light`, `teal2-dark`. The teal2 screens reuse the same components and text styles, with colour overrides.
-
-| Token | Light | Dark | Use |
-|---|---|---|---|
-| primary | #367C80 | #80C7CB | Button fills, borders, selection, chart series |
+| primary | #367C80 | #80C7CB | Button fills, borders, selection, first chart series |
 | primary-text | #317175 | #80C7CB | Teal text on any background |
 | on-primary | #FFFFFF | #092325 | Text on primary |
 | primary-container | #DCEBEB | #1E3A3C | Selected state background |
 | on-primary-container | #123F42 | #D3ECEE | Text on selected state |
+| outline | #737E7B | #7F8D88 | Input and chip borders |
+| divider | #DDD7CA | #33403C | Chart gridlines |
+| error | #9B1C1C | #F4B6B0 | Form errors, the reminders-off card border, the final delete-all button. Never for readings or doses |
 
 Why `primary-text`: `#367C80` as small text falls below 4.5:1 on three light backgrounds. `#317175` is the same hue, darkened until all pass. The dark accent is the same hue (about 183 degrees), lightened.
 
@@ -53,7 +43,7 @@ Why `primary-text`: `#367C80` as small text falls below 4.5:1 on three light bac
 | surface-variant #ECE7DC | 3.91 (fails) | 4.54 |
 | primary-container #DCEBEB | 3.94 (fails) | 4.57 |
 
-Other option 2 pairs: white on `#367C80` 4.83; light on-primary-container 9.43; dark accent on bg, surface, surface-variant and container 9.56, 8.49, 7.01, 6.35; dark on-primary 8.56. As a border or chart line (3:1 needed) `#367C80` passes.
+Other pairs: white on `#367C80` 4.83; light on-primary-container 9.43; dark accent on bg, surface, surface-variant and container 9.56, 8.49, 7.01, 6.35; dark on-primary 8.56. As a border or chart line (3:1 needed) `#367C80` passes. Error text on bg and white text on an error button, light theme, both exceed 7:1; dark pairs use `on-primary` on `error`. Gridlines are decorative.
 
 ## Text styles
 
@@ -77,19 +67,9 @@ Size in dp/pt; all scale with the system text size. Nothing is below 16.
 - Radius: inputs 12, chips and keys 14, cards 16 to 24, buttons fully rounded.
 - Touch targets at least 48 (NFR-05). Main buttons are 56 high.
 
-## Error colour
-
-| Token | Light | Dark | Use |
-|---|---|---|---|
-| error | #9B1C1C | #F4B6B0 | Form errors, the reminders-off card border, the final delete-all button. Never for readings or doses |
-
-Error text on bg and white text on an error button, light theme, both exceed 7:1. Dark pairs use `on-primary` on `error`.
-
 ## Components
 
-Penpot library, group `teal2`: `button-primary`, `button-secondary`, `button-text`, `button-danger`, `chip-off`, `chip-selected`, `time-button`, `tab-today`, `tab-summary`, `tab-medicines`, `tab-visits`, `snackbar`.
-
-The first six teal2 screens (home-due light and dark, add-reading-bp, add-medicine, dose-log, summary-week) still use the option 1 components with colour overrides. Replacing them means removing existing shapes, which needs the product owner's permission.
+Penpot library components (on the `Components` page): `button/primary`, `button/secondary`, `button/text`, `button/danger`, `chip/off`, `chip/selected`, `time-button/default`, `snackbar/default`, `tab-bar/today`, `tab-bar/summary`, `tab-bar/medicines`, `tab-bar/visits`. All screens use these. Dark screens override their colours with the `dark` group.
 
 | Component | Make-up | States |
 |---|---|---|

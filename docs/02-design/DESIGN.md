@@ -14,7 +14,7 @@ Related: [USER-FLOWS.md](USER-FLOWS.md), [DESIGN-SYSTEM.md](DESIGN-SYSTEM.md), [
 
 | Decision | Effect |
 |---|---|
-| Lighter teal `#367C80` | Colour option teal2. Option 1 is kept for reference only. |
+| Lighter teal `#367C80` | Colour option teal2. The earlier deep teal option was removed. |
 | Editable time per medicine | Each medicine has its own Morning, Afternoon and Night times. |
 | One home card per time | Medicines at different times get separate cards, also within the same period. |
 | Tapping the time on an unticked period also ticks it | The period is selected with the new time. |
