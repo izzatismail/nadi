@@ -22,7 +22,7 @@ Teal2 is the chosen colour (product owner, 2026-12-28). The Penpot library colou
 |---|---|---|---|
 | bg | #F6F3EC | #0F1615 | Screen background |
 | surface | #FFFFFF | #19221F | Cards, inputs, tab bar |
-| surface-variant | #ECE7DC | #26312E | Logged or later items |
+| surface-variant | #ECE7DC | #26312E | Logged items, "Next" and "Later" rows, the illustrated keyboard |
 | text | #17211F | #F1EEE6 | Main text |
 | text-secondary | #46524F | #BAC5C1 | Supporting text, second chart series |
 | primary | #367C80 | #80C7CB | Button fills, borders, selection, first chart series |
@@ -31,7 +31,7 @@ Teal2 is the chosen colour (product owner, 2026-12-28). The Penpot library colou
 | primary-container | #DCEBEB | #1E3A3C | Selected state background |
 | on-primary-container | #123F42 | #D3ECEE | Text on selected state |
 | outline | #737E7B | #7F8D88 | Input and chip borders |
-| divider | #DDD7CA | #33403C | Chart gridlines |
+| divider | #DDD7CA | #33403C | Chart gridlines (even steps: 50, 100, 150) |
 | error | #9B1C1C | #F4B6B0 | Form errors, the reminders-off card border, the final delete-all button. Never for readings or doses |
 
 Why `primary-text`: `#367C80` as small text falls below 4.5:1 on three light backgrounds. `#317175` is the same hue, darkened until all pass. The dark accent is the same hue (about 183 degrees), lightened.
@@ -59,7 +59,7 @@ Size in dp/pt; all scale with the system text size. Nothing is below 16.
 | label | 16 | 600 | 1.3 | Field labels, chips, tabs |
 | caption | 16 | 400 | 1.35 | Supporting text |
 | number | 44 | 700 | 1.1 | Reading entry values |
-| key | 28 | 600 | 1.2 | Keypad digits |
+| key | 28 | 600 | 1.2 | Digits in the illustrated keyboard only |
 
 ## Spacing and shape
 
@@ -70,22 +70,22 @@ Size in dp/pt; all scale with the system text size. Nothing is below 16.
 
 ## Components
 
-Penpot library components (on the `Components` page): `button/primary`, `button/secondary`, `button/text`, `button/danger`, `chip/off`, `chip/selected`, `time-button/default`, `snackbar/default`, `tab-bar/today`, `tab-bar/summary`, `tab-bar/medicines`, `tab-bar/visits`. All screens use these. Dark screens override their colours with the `dark` group.
+Penpot library components (on the `Components` page): `button/primary`, `button/secondary`, `button/text`, `button/danger`, `chip/off`, `chip/selected`, `time-button/default`, `snackbar/default`, `tab-bar/today`, `tab-bar/summary`, `tab-bar/medicines`, `tab-bar/visits` (the tab labelled "Appointments"; the component name is unchanged). All screens use these. Dark screens override their colours with the `dark` group.
 
 | Component | Make-up | States |
 |---|---|---|
 | Button | 56 high, fully rounded, grows with text | default; pressed, disabled and focus not drawn |
 | Chip | 48 high, radius 14 | off, selected (border width 2 and tint) |
 | Period row with time button | Tick box, period name, pencil and time | ticked, unticked; large text stacks |
-| Reading field | Label, large value, unit | idle, active, input-limit warning, empty |
-| Keypad | 3 columns, keys 52 to 58 high | default; decimal key for glucose and weight |
+| Reading field | Label, large value, unit | idle, active, empty. An input-limit problem is shown by the dialog, with no red border |
+| Number keyboard | The phone's own, not a Nadi component. The mockups show an illustration | with a decimal key for glucose and weight |
 | Text input | Label above, 56 high | empty, filled, focused, error |
-| Card | Radius 20 or 24 | plain, due (teal border), completed, warning |
-| List row | Title, detail, chevron, icon or status | default |
-| Tab bar | Four tabs, icon and label | one selected; two rows at large text |
+| Card | Radius 20 or 24 | plain, due (teal border), just logged (summary and Undo, no border), completed, warning |
+| List row | Title, detail, chevron, icon or status | default; done (tick and chevron); Next or Later (surface-variant) |
+| Tab bar | Four tabs, icon and label. Widths at 390 wide: 78, 92, 96, 116 | one selected; two rows at large text |
 | Snackbar | Message and Undo button | shown, hidden |
 | Dialog | Scrim, title, text, stacked buttons | confirm, warning, error |
-| Empty state | Icon circle, heading, one line, action | used on Today, Medicines, History, Summary, Visits |
+| Empty state | Icon circle, heading, one line, action | used on Today, Medicines, History, Summary, Appointments |
 | Loading | Placeholder blocks | Today only; local data should load at once |
 
 Only the components listed for the Penpot library are reusable there; the rest are drawn in place. Icons are drawn for this project; no third-party set.
@@ -97,6 +97,16 @@ Only the components listed for the Penpot library are reusable there; the rest a
 - Times are pre-filled with 08:00, 14:00 and 20:00, shown in the phone's format, with no "~".
 - A changed time applies to that medicine only. Reading reminder times (MED-05a) use the same row and apply to that reading only.
 - Ticked: `primary` border, width 2. Unticked: `outline`, width 1.
+
+### Dose actions
+
+- Logging actions are in the past tense: "I took all 3", "I took it", "I skipped it".
+- In the dose log, the two buttons sit side by side; the primary one takes the remaining width.
+- A logged row shows one text action: "Undo" for the latest log, "Change" for earlier ones.
+
+### Form errors
+
+Error text in `caption`, `error` colour, directly under the field or group it belongs to.
 
 ### Reading tags
 

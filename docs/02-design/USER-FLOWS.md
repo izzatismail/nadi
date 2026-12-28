@@ -1,38 +1,48 @@
 # Nadi: User Flows
 
-Status: **Proposed**. Based on PRD v0.4. Same flows on Android and iOS. Screen details: [DESIGN.md](DESIGN.md).
+Status: **Proposed**. Based on PRD v0.4. Same flows on Android and iOS. Screen details, and which rules are Proposed: [DESIGN.md](DESIGN.md).
 
 ## 1. First launch (US-01, SET-01, SET-15)
 
 ```
 Language -> Medical and privacy notice --[I agree]--> Name -> Medicines (add or skip)
-  -> Readings to track -> Times for each reading -> Notification permission
-       allowed: test reminder -> "You are all set" (no backup) -> Today
-       refused or "Not now": "You are all set" -> Today with reminders-off card
+  -> Readings to track -> Times for each reading
+  -> Hide details in notifications?  Hide | Show names | Skip (= hidden)
+  -> Notification permission
+       allowed: test reminder -> "I can see it" -> "You are all set" (no backup) -> Today
+                              -> "I can't see it" -> Open phone settings | Send it again
+                                                   | Continue without reminders
+       refused or "Not now": "You are all set" -> Today
+                             (reminders-off card shown when notifications are off)
 ```
 No health data can be entered before "I agree".
 
-## 2. Medicine reminder (US-02, MED-02 to MED-04)
+## 2. Medicine reminder (US-02, MED-02 to MED-04, MED-06)
 
 ```
 Reminder at its time (one per time)
-  "All taken"      -> logged, no repeat
+  names every medicine:  "I took all 3" / "I took it" -> logs those not yet logged
+  details hidden, or names cut off: no such button
   "Snooze 10 min"  -> reminds again in 10 minutes
-  tap              -> Dose log: Taken / Skip per medicine, Snooze
-  nothing          -> repeats after 30 minutes
+  tap              -> Dose log: I took it / I skipped it per medicine, Snooze
+  nothing          -> repeats after 30 minutes (names those not logged)
                       2 hours after the time: counted "not recorded" until logged
-From Today: "Take all", or "Choose one by one" -> Dose log
+From Today (due cards): "I took all 3", or "Choose one by one" -> Dose log
+From Today (Next / Later rows): Dose log -> log early, same day
+Correct a log:  Undo on the card or row, just after logging
+                later: Change (dose log) or Edit dose (history) -> Taken | Skipped | Not taken yet
 ```
 
 ## 3. Reading (US-03, REC-02, REC-03)
 
 ```
-Reading reminder, or "Enter reading" on Today -> entry screen with keypad
+Reading reminder, or "Enter reading" on Today -> entry screen with number keyboard
 "+ Add a reading" -> choose type -> entry screen
   BP: upper -> lower -> pulse; glucose: fasting / before meal / after meal
   optional tags and note -> Save
       outside input limits -> "Is this right?" -> Change it | Yes, save it
-      save fails          -> "Could not save" -> Try again | Cancel
+      save fails          -> "Could not save" -> Try again | Cancel (entries kept)
+Reminder not acted on -> repeats after 30 minutes
 9 pm: due BP or glucose not logged -> "Not logged yet today"
 ```
 
@@ -42,15 +52,21 @@ Reading reminder, or "Enter reading" on Today -> entry screen with keypad
 Medicines tab -> Add medicine: name, dose, meals, repeat (days), periods and times -> Save
   tap a time  -> time picker -> time set and period ticked
   tap the row -> tick or untick
-  missing name -> error under the field
+  missing name, no time ticked, or no chosen day -> error text, entries kept
 Medicines tab -> a medicine -> Edit -> Save changes | Delete (flow 7)
 ```
+
+After an edit or add:
+- A dose already logged stays logged; no second reminder that day. Past records keep the name and dose.
+- A dose not yet logged today follows the new time. If that time has already passed, it is not due and not counted (Proposed).
 
 ## 5. Appointments (US-04, APT-01 to APT-04)
 
 ```
-Visits -> Add appointment -> Save -> reminders 1 day and 3 hours before
-Visits -> past appointment -> Attended | Missed, next date (optional) -> Save
+Appointments -> Add appointment -> Save -> reminders 1 day and 3 hours before
+Appointments -> upcoming appointment -> Save changes | Delete (flow 7)
+Appointments -> past appointment -> Attended | Missed, next date and time (optional) -> Save
+                                 -> Edit this appointment | Delete appointment (flow 7)
 ```
 
 ## 6. Summaries and history (US-05, US-06)
@@ -63,12 +79,16 @@ Summary: Week <-> Month, previous and next period
 ## 7. Delete and undo (US-06, DEL-01 to DEL-10)
 
 ```
-Delete -> item hidden at once, snackbar with Undo (10 s; with a screen reader, until dismissed or leaving)
+Delete -> item hidden at once, snackbar with Undo
+  stays 10 s; with a screen reader, until dismissed or the user leaves the screen (DEL-02)
+  another screen, no screen reader -> snackbar stays for the rest of the 10 s (DEL-10)
   Undo                -> item and reminders restored
   closes              -> erased for good
-  another delete      -> first one erased, Undo offered for the new one
+  another delete      -> first one erased, Undo offered for the new one (DEL-09)
   app closed meanwhile -> erased by the next launch
 ```
+
+Dose Undo (flow 2) is on the dose card and is separate from this snackbar.
 
 ## 8. Settings
 
