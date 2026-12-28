@@ -34,7 +34,7 @@ Calculated contrast for option 1, both themes: text pairs are at least 6:1; inpu
 
 ## Colour option 2: lighter teal (teal2)
 
-Proposed. No choice has been made between option 1 (the table above) and option 2. Only the tokens below differ; all others are shared. Penpot colour groups: `teal2-light`, `teal2-dark`. The teal2 screens reuse the same components and text styles, with colour overrides.
+**Chosen colour** (product owner, 2026-12-28). Option 1 (the table above) is kept for reference. Only the tokens below differ; all others are shared. Penpot colour groups: `teal2-light`, `teal2-dark`. The teal2 screens reuse the same components and text styles, with colour overrides.
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
@@ -84,6 +84,21 @@ Penpot library components: `button/primary`, `button/secondary`, `button/text`, 
 Drawn in the screens and not yet made into components: top bar, cards, text input, time row with checkbox, reading field, keypad, statistic, chart, icons (drawn for this project, no third-party set).
 
 States shown: button default; chip off and selected; reading field idle and active; dose due and taken; time row off and on. Pressed, disabled, focus, error, empty, loading and the Undo snackbar are not designed yet.
+
+### Time row with time button (add medicine)
+
+Penpot component: `teal2/time-button`, inside a row with a tick box and the period name (Morning, Afternoon, Night). Basis: MED-01.
+
+- Two separate targets. Tapping the time button opens the system time picker. Tapping anywhere else on the row ticks or unticks that period.
+- The button is 48 high, with a pencil icon (drawn for this project) and the time. Ticked: `primary` border, width 2. Unticked: `outline` border, width 1. Text and icon use `primary-text` on `surface`.
+- Times are pre-filled with 08:00, 14:00 and 20:00 and shown in the phone's time format, with no "~".
+- A changed time applies to that medicine only.
+- Screen readers need two controls per row, each naming the period (Proposed).
+- Not designed yet: the unticked time tap (whether it also ticks the row), the picker, pressed and focus states, large text.
+
+### Reading tags
+
+The tags sit under the label "Anything to note? (optional)" (REC-06).
 
 ## Not yet covered
 
