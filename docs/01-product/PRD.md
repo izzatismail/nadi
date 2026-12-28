@@ -1,6 +1,6 @@
 # Nadi: Product Requirements
 
-Version 0.4. Status: **Draft, not approved**. One document for Android and iOS.
+Version 0.4. Status: **Approved** (2026-12-28). One document for Android and iOS.
 Source: [project brief](../00-overview/PROJECT-BRIEF.md) and later product owner decisions. Where they differ, this PRD applies (section 10).
 
 ## How to read
