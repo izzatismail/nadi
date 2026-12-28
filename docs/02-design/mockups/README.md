@@ -5,7 +5,7 @@ Status: **the lighter teal (teal2, `#367C80`) is the chosen colour. No mockup is
 Shared by Android and iOS, 390 wide (844 high; taller where the image shows a whole scrolling screen). Penpot file ID `f58314f6-2d68-802a-8009-29f5a1de0c9e`.
 Tokens and styles: [DESIGN-SYSTEM.md](../DESIGN-SYSTEM.md).
 
-**Re-export pending:** the Penpot file now has `space-title-gap` on 56 screens, but their images below still show the older spacing.
+All images were exported on 2026-12-28 with the chosen font and `space-title-gap`.
 
 ## Penpot pages
 
@@ -33,15 +33,15 @@ Bahasa Malaysia text in the large-text images is a draft translation. Those imag
 | File | Screen | State | Theme | Requirements | Board ID | SHA-256 |
 |---|---|---|---|---|---|---|
 | `mobile/setup-language-default-teal2-light.png` | setup-language | default | light | SET-01, SET-03, SET-15 | `fd42962c-78f9-80dc-8009-2a157013e617` | `add5c61e1d473acbbd3e3025bd3919d74cac25240e19b6f7d3546934e328e599` |
-| `mobile/setup-notice-default-teal2-light.png` | setup-notice | default | light | SET-07, SET-07a, SET-12, SET-15 | `fd42962c-78f9-80dc-8009-2a159f3d5649` | `6b9dad5514f238f6e4cd8ef16c5d39b545f98f20b0bfb6ae0497fe157c139386` |
-| `mobile/setup-name-default-teal2-light.png` | setup-name | default | light | SET-01, US-01 | `fd42962c-78f9-80dc-8009-2a159f5bd429` | `87167260afae1fca623bd6411f61eff033a024e720e310971ef850d455c848bc` |
+| `mobile/setup-notice-default-teal2-light.png` | setup-notice | default | light | SET-07, SET-07a, SET-12, SET-15 | `fd42962c-78f9-80dc-8009-2a159f3d5649` | `002665ecce8a75503c62d3e6786d25c736d85501ca57b275bb26543cebad80ab` |
+| `mobile/setup-name-default-teal2-light.png` | setup-name | default | light | SET-01, US-01 | `fd42962c-78f9-80dc-8009-2a159f5bd429` | `f21d17f199117f4b2a7d7786e876476f77f6b03b65abaabef072bb2820439b90` |
 | `mobile/setup-medicines-empty-teal2-light.png` | setup-medicines | empty | light | SET-01, MED-01 | `fd42962c-78f9-80dc-8009-2a159f762934` | `3856094a703da29cbb28630db4b922f6c1e0bc1d439e56617444baac8c5a3c44` |
-| `mobile/setup-medicines-added-teal2-light.png` | setup-medicines | added | light | SET-01, MED-01 | `fd42962c-78f9-80dc-8009-2a159f8e1f0a` | `4dfc0b65810d89b1f1afc0c981f3538bf04df42c6e25ca6b18ffe1f3e59fba6b` |
-| `mobile/setup-readings-default-teal2-light.png` | setup-readings | default | light | SET-01, MED-05 | `fd42962c-78f9-80dc-8009-2a159fa93f86` | `3e50760f5c0c6d31f56052e2296c6320f77555fe9b90c93ff4e6a88769ef5534` |
-| `mobile/setup-reading-times-default-teal2-light.png` | setup-reading-times | default | light | MED-05a | `fd42962c-78f9-80dc-8009-2a159fc46d4a` | `3df65651befd521ada58dad51b26542a7f2d5ccfcffec286927da64b9092cae7` |
+| `mobile/setup-medicines-added-teal2-light.png` | setup-medicines | added | light | SET-01, MED-01 | `fd42962c-78f9-80dc-8009-2a159f8e1f0a` | `d2efb4ffa85cfa025a65cdf8fdc429b4a1ca342428565695ecfc0415cc4a89c0` |
+| `mobile/setup-readings-default-teal2-light.png` | setup-readings | default | light | SET-01, MED-05 | `fd42962c-78f9-80dc-8009-2a159fa93f86` | `e4cf5d98d00a62e7ebe2fa6cd503e29e3d0cb546943512e18f913f0d10aaeb39` |
+| `mobile/setup-reading-times-default-teal2-light.png` | setup-reading-times | default | light | MED-05a | `fd42962c-78f9-80dc-8009-2a159fc46d4a` | `00aafd2f6dc034ad9cb16c143c103a43260288940227d8aa90f98517ce19433f` |
 | `mobile/setup-notification-permission-default-teal2-light.png` | setup-notification-permission | default | light | SET-01, SET-13 | `fd42962c-78f9-80dc-8009-2a159fe4574a` | `0ad6c57c40d503f34b8f94f7999799322895d762a0ef0d9139d2842897780fd4` |
 | `mobile/setup-test-reminder-sent-teal2-light.png` | setup-test-reminder | sent | light | SET-02 | `fd42962c-78f9-80dc-8009-2a159ff55f91` | `c4a0be57d970cde5114d0e3c2a4fa7b7d8b498f97c1a36e5b1de62bda9fa810e` |
-| `mobile/setup-done-default-teal2-light.png` | setup-done | default | light | SET-08 | `fd42962c-78f9-80dc-8009-2a15a00e59d8` | `b4443068ce8ba448518ca336213848044dfdb4c85e1c83ab4e64dddb2c253ecb` |
+| `mobile/setup-done-default-teal2-light.png` | setup-done | default | light | SET-08 | `fd42962c-78f9-80dc-8009-2a15a00e59d8` | `cb6aa560b9737907298bb0c1dba61d89f2a88a38a6179957d6576d448e201bdd` |
 
 ### 2 Today
 
@@ -49,90 +49,90 @@ Bahasa Malaysia text in the large-text images is a draft translation. Those imag
 |---|---|---|---|---|---|---|
 | `mobile/home-empty-teal2-light.png` | home | empty | light | SET-06 | `fd42962c-78f9-80dc-8009-2a15af78a915` | `84612ce312163185d265755b6a33422c533728d86de55788bc32a5bf1d94ab14` |
 | `mobile/home-loading-teal2-light.png` | home | loading | light | SET-06 | `fd42962c-78f9-80dc-8009-2a15afa37ccb` | `c46d36e38894a3350721f4f2da7039017c740616d180e8e766942874f79ecb1a` |
-| `mobile/home-due-teal2-light.png` | Home (today) | items due | light | SET-06, MED-03, MED-04, MED-05 | `fd42962c-78f9-80dc-8009-2a15afb6bacc` | `15b3bc616ba6fd6c6deb48a708ba4142f3e4cf211bdb29e09bde09662abd4a12` |
-| `mobile/home-due-two-times-teal2-light.png` | home-due-two-times | two-times | light | SET-06, MED-03 | `fd42962c-78f9-80dc-8009-2a15afdaeca9` | `036d505e20169f87e84136b471723339ef3edf5f49c7743cb985d3f7cbaa9dd6` |
-| `mobile/home-partial-teal2-light.png` | home | partial | light | SET-06, MED-04 | `fd42962c-78f9-80dc-8009-2a15b0003180` | `59cbcf2b42690abf35236e4d261e81241de7132417d2147e826ba0bef2b359b7` |
-| `mobile/dose-log-partial-teal2-light.png` | Grouped dose log | one of three taken | light | MED-03, MED-04 | `fd42962c-78f9-80dc-8009-2a15b0227c86` | `5b9483e3cab4bfbe945c746164996eaa65027f20fb28e819803a1e5b6f6d0e45` |
-| `mobile/home-all-done-teal2-light.png` | home | all-done | light | SET-06, MED-04 | `fd42962c-78f9-80dc-8009-2a15b039e9f3` | `a5661dbefdc4e5f79187797951af6f1c552473378e92346ab164853d6a2f64b6` |
-| `mobile/home-later-teal2-light.png` | home | later | light | SET-06 | `fd42962c-78f9-80dc-8009-2a15b059a8f3` | `fb3fa8dd94e9e7559a67cc3a5ef26ce53b2f7d45b2001d8d769dba19f2836414` |
-| `mobile/home-notifications-off-teal2-light.png` | home | notifications-off | light | SET-13 | `fd42962c-78f9-80dc-8009-2a15b076e2ce` | `2e65f121ef0f432d900fe74a2ea9aa077b0f2a4392798497ee96d8684f344d91` |
+| `mobile/home-due-teal2-light.png` | Home (today) | items due | light | SET-06, MED-03, MED-04, MED-05 | `fd42962c-78f9-80dc-8009-2a15afb6bacc` | `d894fa11262f6c6605f82fd825b36fa4cd72970438d9e4c2ffa8698d9bab0440` |
+| `mobile/home-due-two-times-teal2-light.png` | home-due-two-times | two-times | light | SET-06, MED-03 | `fd42962c-78f9-80dc-8009-2a15afdaeca9` | `1a541a9ad5bfa52ccfb34d1e08949b2ed2d0c534cbe6bd6ad6e04488dc028d75` |
+| `mobile/home-partial-teal2-light.png` | home | partial | light | SET-06, MED-04 | `fd42962c-78f9-80dc-8009-2a15b0003180` | `82f43b8d445fd677a55c590cb7ef9b91db52d065e6e6d1ee544b708130e5ec85` |
+| `mobile/dose-log-partial-teal2-light.png` | Grouped dose log | one of three taken | light | MED-03, MED-04 | `fd42962c-78f9-80dc-8009-2a15b0227c86` | `572946884a5eb984a513c616ef2dc9003a8cdafe47315699955fe8f1285a202a` |
+| `mobile/home-all-done-teal2-light.png` | home | all-done | light | SET-06, MED-04 | `fd42962c-78f9-80dc-8009-2a15b039e9f3` | `f8b9075946666c4d702437138b25039d090575132eea85799841fe28c54f72b3` |
+| `mobile/home-later-teal2-light.png` | home | later | light | SET-06 | `fd42962c-78f9-80dc-8009-2a15b059a8f3` | `4ee855c43db801f5592841c3b8cac6f743fcc9985967155a37bdbba6d44e25ab` |
+| `mobile/home-notifications-off-teal2-light.png` | home | notifications-off | light | SET-13 | `fd42962c-78f9-80dc-8009-2a15b076e2ce` | `7143c68bf37cf39ae4e120d34bf2d6fd641bbf4d5e3855dccb64a5dcc3f25a38` |
 
 ### 3 Readings
 
 | File | Screen | State | Theme | Requirements | Board ID | SHA-256 |
 |---|---|---|---|---|---|---|
-| `mobile/add-reading-choose-teal2-light.png` | add-reading | choose | light | REC-01 | `fd42962c-78f9-80dc-8009-2a15c5711698` | `5fadcc698d24bdaeb83a49dd40bdf60d6104f0c69ac785c95281eb761c11d654` |
-| `mobile/add-reading-bp-teal2-light.png` | Add blood pressure | entry in progress | light | REC-01, REC-02, REC-03, REC-06, REC-08 | `fd42962c-78f9-80dc-8009-2a15c59488b8` | `4782e4e18168b1a40e5d2b81b8ddd0dcb16d26f102038c39a80d6f25e031371c` |
-| `mobile/add-reading-bp-confirm-teal2-light.png` | add-reading-bp | confirm | light | REC-04 | `fd42962c-78f9-80dc-8009-2a15c5b717c5` | `f6700529aba4b369bf189249d0a081b1a92f60771748d7f01100252d89d05240` |
-| `mobile/add-reading-glucose-filled-teal2-light.png` | add-reading-glucose | filled | light | REC-01, REC-05, REC-06 | `fd42962c-78f9-80dc-8009-2a15c5dc9c18` | `6416c627bdf2e2bee574a4baa52414f9133e740e80a47a14b9c7ede782ed568b` |
-| `mobile/add-reading-pulse-filled-teal2-light.png` | add-reading-pulse | filled | light | REC-01, REC-06 | `fd42962c-78f9-80dc-8009-2a15c5fd8aaf` | `ba1f2a2d35c06d96284a306b3c55424d7041cb3430c0ce4f31540880c3a2c51d` |
-| `mobile/add-reading-weight-filled-teal2-light.png` | add-reading-weight | filled | light | REC-01, REC-06 | `fd42962c-78f9-80dc-8009-2a15c61d30bb` | `1b85adeff05ea7380c874e5037f73130bf3f957a5fa442b354e5e72e95ba5eba` |
-| `mobile/history-default-teal2-light.png` | history | default | light | REC-07, REC-08, SUM-06 | `fd42962c-78f9-80dc-8009-2a15c63e2ce7` | `83fc3882c0ad32b0e73b53853f71f46de5ed67962379c301735013371b360caf` |
-| `mobile/history-empty-teal2-light.png` | history | empty | light | SUM-06 | `fd42962c-78f9-80dc-8009-2a15c66c2287` | `2d83ee014cfbaaecfb8fcd69d4468934cfd821a39cff767ff54cc22ab2775b42` |
-| `mobile/history-deleted-undo-teal2-light.png` | history | deleted-undo | light | DEL-01, DEL-02, DEL-09 | `fd42962c-78f9-80dc-8009-2a15c689b0a2` | `270efa0eb46429670491b371ad4f4d2ebe677406f37144bdf32b006e77fd0d5d` |
-| `mobile/edit-reading-default-teal2-light.png` | edit-reading | default | light | REC-08, DEL-01 | `fd42962c-78f9-80dc-8009-2a15c6a868ee` | `f6fb0a677d660e362ac0589ab1a1f0c83f02ef9bd3228f9db3ca853171f2498c` |
-| `mobile/edit-dose-default-teal2-light.png` | edit-dose | default | light | MED-04, SUM-03a | `fd42962c-78f9-80dc-8009-2a15c6c558f4` | `7ca267bbfa9bc12ab8f3d5e07ea3a7bc9e37ed2464123f5679b642c70ef2664f` |
-| `mobile/error-save-failed-teal2-light.png` | error-save | failed | light | Proposed | `fd42962c-78f9-80dc-8009-2a15c6d9e644` | `5ea968192df9a5824decce8fa9f02e41d3ffbfa77c3cc9e062145247917e73bd` |
+| `mobile/add-reading-choose-teal2-light.png` | add-reading | choose | light | REC-01 | `fd42962c-78f9-80dc-8009-2a15c5711698` | `ceca9f9078c4292b93d3de1cdd7ecbc8ce37b22c747a682aa35d0b29c58d13c5` |
+| `mobile/add-reading-bp-teal2-light.png` | Add blood pressure | entry in progress | light | REC-01, REC-02, REC-03, REC-06, REC-08 | `fd42962c-78f9-80dc-8009-2a15c59488b8` | `b2f1adf6eb75395d1ddaf2e433b087e61b5bc6609b26f31efd3448dce90b46e8` |
+| `mobile/add-reading-bp-confirm-teal2-light.png` | add-reading-bp | confirm | light | REC-04 | `fd42962c-78f9-80dc-8009-2a15c5b717c5` | `5a5d2101092a019f402f05b496205ce2c6f355e5839623ad2bf0a11dfe6983f3` |
+| `mobile/add-reading-glucose-filled-teal2-light.png` | add-reading-glucose | filled | light | REC-01, REC-05, REC-06 | `fd42962c-78f9-80dc-8009-2a15c5dc9c18` | `67f0fb364e80576b3b0c2b5c1f0cb1a4cf8cc715c8a054ea77e40a4ded0a06d4` |
+| `mobile/add-reading-pulse-filled-teal2-light.png` | add-reading-pulse | filled | light | REC-01, REC-06 | `fd42962c-78f9-80dc-8009-2a15c5fd8aaf` | `84673a711e95032ddb5923a907958bbe00b8e375a9a6f6f2a70d8c393966e2b1` |
+| `mobile/add-reading-weight-filled-teal2-light.png` | add-reading-weight | filled | light | REC-01, REC-06 | `fd42962c-78f9-80dc-8009-2a15c61d30bb` | `e42583380f2057e04e2ec6aaf6a62efe83c8d334224a84a0126e08c67f898b2c` |
+| `mobile/history-default-teal2-light.png` | history | default | light | REC-07, REC-08, SUM-06 | `fd42962c-78f9-80dc-8009-2a15c63e2ce7` | `3597856d7102fece5e9db0c8a8ff6f1ce2660ebfcc99c2cbdfcbf96933b7467a` |
+| `mobile/history-empty-teal2-light.png` | history | empty | light | SUM-06 | `fd42962c-78f9-80dc-8009-2a15c66c2287` | `3a3389c9570bf183db2dc3fdef984d22c53dacfb5d26af753c74995ca46014e1` |
+| `mobile/history-deleted-undo-teal2-light.png` | history | deleted-undo | light | DEL-01, DEL-02, DEL-09 | `fd42962c-78f9-80dc-8009-2a15c689b0a2` | `4ae4e90a88887e98fc1f03fd5041b2195da39bdc2499718b2cfb4f89994d03c4` |
+| `mobile/edit-reading-default-teal2-light.png` | edit-reading | default | light | REC-08, DEL-01 | `fd42962c-78f9-80dc-8009-2a15c6a868ee` | `b24382dd3149f2b2634a7d9d385c3b88481683125ff5e3b70f51ec11576083cc` |
+| `mobile/edit-dose-default-teal2-light.png` | edit-dose | default | light | MED-04, SUM-03a | `fd42962c-78f9-80dc-8009-2a15c6c558f4` | `6a53b595cc8d3bc5f4631e01acfcd178128e4902450e7d15b8464287552589e8` |
+| `mobile/error-save-failed-teal2-light.png` | error-save | failed | light | Proposed | `fd42962c-78f9-80dc-8009-2a15c6d9e644` | `4d1856c4cc2c7a1e39033181435249838f4ddb06ac471a5470ef31cd0d615a2d` |
 
 ### 4 Medicines
 
 | File | Screen | State | Theme | Requirements | Board ID | SHA-256 |
 |---|---|---|---|---|---|---|
 | `mobile/medicines-empty-teal2-light.png` | medicines | empty | light | MED-01 | `fd42962c-78f9-80dc-8009-2a15cce17152` | `910e2dda75b7240ea7e35d124922f37de40b5e584a3fb9fcdb2dfe921fb644da` |
-| `mobile/medicines-list-teal2-light.png` | medicines | list | light | MED-01 | `fd42962c-78f9-80dc-8009-2a15cd08bf7b` | `093aac0378bb1fbfd5db7fa640d447b0f125098f43fcd70e12c1e0d48f0883e5` |
-| `mobile/add-medicine-teal2-light.png` | Add medicine | filled | light | MED-01 | `fd42962c-78f9-80dc-8009-2a15cd24bc1e` | `80042a98376e3e6e58fe52dc7a964f73f03126b71dd3db25d86e6e66030d2fba` |
-| `mobile/add-medicine-error-teal2-light.png` | add-medicine | error | light | MED-01 | `fd42962c-78f9-80dc-8009-2a15cd41dd28` | `caa464b36f4df07c763f2d9c3e2ccc2933bec630a8faaadb106fa444035da010` |
-| `mobile/add-medicine-chosen-days-teal2-light.png` | add-medicine | chosen-days | light | MED-01 | `fd42962c-78f9-80dc-8009-2a15cd64ad3c` | `c842efefc5a1637237f714bc05fe95fa0102d6402779ca8962618e83443cbc9a` |
-| `mobile/add-medicine-time-picker-teal2-light.png` | add-medicine | time-picker | light | MED-01 | `fd42962c-78f9-80dc-8009-2a15cd8b8fe9` | `9a5fb60eb72ea1699e0a53d61eeecb9ce8c395364320d63f52685ef7cbd9bd55` |
-| `mobile/edit-medicine-default-teal2-light.png` | edit-medicine | default | light | MED-01, US-06, DEL-01 | `fd42962c-78f9-80dc-8009-2a15cdb55111` | `fe1ad9778d6b24c23e3d6d6b8d72fca78ea816f16b61ef97f77a490716b821b4` |
-| `mobile/medicines-deleted-undo-teal2-light.png` | medicines | deleted-undo | light | DEL-01, DEL-02, DEL-04 | `fd42962c-78f9-80dc-8009-2a15cde4c748` | `b1a7742fc714299cd2c3220b10f6a4b626581287a413fffe275b561d27041240` |
+| `mobile/medicines-list-teal2-light.png` | medicines | list | light | MED-01 | `fd42962c-78f9-80dc-8009-2a15cd08bf7b` | `55ce4ea0181c6db40ed7905ab1d8d192fb26179a720786808e6f6f2ccbae3f88` |
+| `mobile/add-medicine-teal2-light.png` | Add medicine | filled | light | MED-01 | `fd42962c-78f9-80dc-8009-2a15cd24bc1e` | `ba580acf923a730bcef87aed4fadcc3dd881e5ea69412741380f5897e3818fe1` |
+| `mobile/add-medicine-error-teal2-light.png` | add-medicine | error | light | MED-01 | `fd42962c-78f9-80dc-8009-2a15cd41dd28` | `f0eb96098dc152c9da02086c805043ee46a67ecc0753448536ca445aa91ed399` |
+| `mobile/add-medicine-chosen-days-teal2-light.png` | add-medicine | chosen-days | light | MED-01 | `fd42962c-78f9-80dc-8009-2a15cd64ad3c` | `9d40cccd1191ad5fb42dbaa0db61c4d8a003497bd53c6bd02aa643270554109b` |
+| `mobile/add-medicine-time-picker-teal2-light.png` | add-medicine | time-picker | light | MED-01 | `fd42962c-78f9-80dc-8009-2a15cd8b8fe9` | `07205bc769c267f762fc1ccb3c29a9cebe6fb99db5e1efd5ebcc6e63d503668d` |
+| `mobile/edit-medicine-default-teal2-light.png` | edit-medicine | default | light | MED-01, US-06, DEL-01 | `fd42962c-78f9-80dc-8009-2a15cdb55111` | `71987e0a2e4778f039da5555236025b680750f0cfed80705e6a05e347166f06f` |
+| `mobile/medicines-deleted-undo-teal2-light.png` | medicines | deleted-undo | light | DEL-01, DEL-02, DEL-04 | `fd42962c-78f9-80dc-8009-2a15cde4c748` | `c92a516e7bba571a29b6f80a995f2815de0cd27087b506986958115659436412` |
 
 ### 5 Summary
 
 | File | Screen | State | Theme | Requirements | Board ID | SHA-256 |
 |---|---|---|---|---|---|---|
-| `mobile/summary-week-teal2-light.png` | Summary (week) | with data, one day without a reading | light | SUM-01, SUM-03, SUM-04, SUM-05, SUM-06, REC-07 | `fd42962c-78f9-80dc-8009-2a15d3948982` | `3f0424eb20b2efa770e54407fafbac9273963971c75fb14a431b0c78ffc06461` |
-| `mobile/summary-month-data-teal2-light.png` | summary-month | data | light | SUM-02, SUM-03, SUM-04, SUM-05, APT-04 | `fd42962c-78f9-80dc-8009-2a15d3d7d546` | `27ca11718a38a7f318fe65f375b90e94d3a44c7c52f74b1f5aaaab7ffad8f756` |
-| `mobile/summary-empty-teal2-light.png` | summary | empty | light | SUM-01, SUM-02 | `fd42962c-78f9-80dc-8009-2a15d42d2a88` | `e37793b8d32677b7009f12b90c2c035f8f867d1da3a5454f8b22e58604183d33` |
+| `mobile/summary-week-teal2-light.png` | Summary (week) | with data, one day without a reading | light | SUM-01, SUM-03, SUM-04, SUM-05, SUM-06, REC-07 | `fd42962c-78f9-80dc-8009-2a15d3948982` | `3aa4c0be4d77a073a65537475b1a2072b2623740546255d812fb161383a89ea5` |
+| `mobile/summary-month-data-teal2-light.png` | summary-month | data | light | SUM-02, SUM-03, SUM-04, SUM-05, APT-04 | `fd42962c-78f9-80dc-8009-2a15d3d7d546` | `a379554b4e068165d22a87b74b3f970738820d924d38ac399d3910e260586017` |
+| `mobile/summary-empty-teal2-light.png` | summary | empty | light | SUM-01, SUM-02 | `fd42962c-78f9-80dc-8009-2a15d42d2a88` | `115069082e00480c5a06d61b63ca0432ae745b2961edd2d5739f55365aaefb94` |
 
 ### 6 Appointments
 
 | File | Screen | State | Theme | Requirements | Board ID | SHA-256 |
 |---|---|---|---|---|---|---|
 | `mobile/appointments-empty-teal2-light.png` | appointments | empty | light | APT-01, APT-02 | `fd42962c-78f9-80dc-8009-2a15d59c0820` | `4f4f64581ac7b3064ce2115f3b658f7dab9498a6f153efd5e769cf86b8cb00ee` |
-| `mobile/appointments-list-teal2-light.png` | appointments | list | light | APT-01, APT-03 | `fd42962c-78f9-80dc-8009-2a15d5c34845` | `768fdf496935115b2ba375f72d3ef7ca18abffee4132a4fa572799e33e96c224` |
-| `mobile/add-appointment-filled-teal2-light.png` | add-appointment | filled | light | APT-01 | `fd42962c-78f9-80dc-8009-2a15d5dfbec8` | `16ca84726df7a0850e3b54d79ef3f47ca690553161f146fdbefa1883fb01d214` |
-| `mobile/edit-appointment-default-teal2-light.png` | edit-appointment | default | light | APT-01, DEL-01 | `fd42962c-78f9-80dc-8009-2a15d5f40b55` | `f855a3e6fcf34e6dd73d94218d848929c0da4ca5b1a05cd9258197801dc289e9` |
-| `mobile/appointment-follow-up-default-teal2-light.png` | appointment-follow-up | default | light | APT-03 | `fd42962c-78f9-80dc-8009-2a15d60d41b4` | `e87f9dfee897113020f7af4607cb6240aaf48fbf40244eeece9dd3b3e5b8e6cd` |
+| `mobile/appointments-list-teal2-light.png` | appointments | list | light | APT-01, APT-03 | `fd42962c-78f9-80dc-8009-2a15d5c34845` | `a92ed0bdc9726ca878562438d24e0c96cd5122e9e8c1574bd45a4b4eaf3df89e` |
+| `mobile/add-appointment-filled-teal2-light.png` | add-appointment | filled | light | APT-01 | `fd42962c-78f9-80dc-8009-2a15d5dfbec8` | `0c8d0a1800181861c8b5fc33ed7369ebb79df874feac2cea7b9613c6169c32f3` |
+| `mobile/edit-appointment-default-teal2-light.png` | edit-appointment | default | light | APT-01, DEL-01 | `fd42962c-78f9-80dc-8009-2a15d5f40b55` | `2c48fa2d8ceb47a7d328d15789c9f7bd56aaf75a05d664f94a1d124936275452` |
+| `mobile/appointment-follow-up-default-teal2-light.png` | appointment-follow-up | default | light | APT-03 | `fd42962c-78f9-80dc-8009-2a15d60d41b4` | `74d24180f28e7257f8bd8518572334e923238511b2398366904ade19c898edec` |
 
 ### 7 Settings
 
 | File | Screen | State | Theme | Requirements | Board ID | SHA-256 |
 |---|---|---|---|---|---|---|
-| `mobile/settings-default-teal2-light.png` | settings | default | light | MED-06, SET-09, DEL-05 | `fd42962c-78f9-80dc-8009-2a15dbad92b3` | `76c07c53b9ec1bf31c0a859674faf7d49f9d3eae9c1364d0d7c6394fb8ba6854` |
-| `mobile/settings-readings-default-teal2-light.png` | settings-readings | default | light | MED-05, MED-05a | `fd42962c-78f9-80dc-8009-2a15dbdd8a8d` | `5e6967d67f22d915cabca54daf0b05f279ade143753ce82dd033d38441b89173` |
-| `mobile/about-default-teal2-light.png` | about | default | light | SET-07a, SET-08 | `fd42962c-78f9-80dc-8009-2a15dbfce842` | `eb4075882a990fdc97645e1cca25ab2f7edc3c061efb47d4984befea8dbb9671` |
-| `mobile/privacy-notice-placeholder-teal2-light.png` | privacy-notice | placeholder | light | SET-12 | `fd42962c-78f9-80dc-8009-2a15dc0fe2b3` | `de767765389b1875669cc2d1f1892d921cfc598b157248ecc23bcb1643fb68ba` |
-| `mobile/feedback-warning-default-teal2-light.png` | feedback-warning | default | light | SET-09 | `fd42962c-78f9-80dc-8009-2a15dc2f170a` | `c9b6f6d3e7c056cb374de95e49c293ca725f49f9e3bf9e66c339e76f2fed1b56` |
-| `mobile/delete-all-confirm-teal2-light.png` | delete-all | confirm | light | DEL-05, DEL-07 | `fd42962c-78f9-80dc-8009-2a15dc4807d0` | `2973d77f48d7cac62a3ca79234c59a031a8c7923f361f0c86f9c5e91642e3fc1` |
+| `mobile/settings-default-teal2-light.png` | settings | default | light | MED-06, SET-09, DEL-05 | `fd42962c-78f9-80dc-8009-2a15dbad92b3` | `8456db4bddfd29373190136cfdfae819a400b28db5cdc6e8340812fb8ced5952` |
+| `mobile/settings-readings-default-teal2-light.png` | settings-readings | default | light | MED-05, MED-05a | `fd42962c-78f9-80dc-8009-2a15dbdd8a8d` | `8935b494678914066c13e7a42a10aeaa26292ff90166224a3edce0a12919b303` |
+| `mobile/about-default-teal2-light.png` | about | default | light | SET-07a, SET-08 | `fd42962c-78f9-80dc-8009-2a15dbfce842` | `8702982e12e8cc89351cd674cc3b51ede16355dfbc1d4ebad7296b5370cd125e` |
+| `mobile/privacy-notice-placeholder-teal2-light.png` | privacy-notice | placeholder | light | SET-12 | `fd42962c-78f9-80dc-8009-2a15dc0fe2b3` | `dd4011da629a0fa6142bde8cc03f001bc75e05ec7ad53e04ced0e60169fbfe66` |
+| `mobile/feedback-warning-default-teal2-light.png` | feedback-warning | default | light | SET-09 | `fd42962c-78f9-80dc-8009-2a15dc2f170a` | `67c6a762ce4099caa3d5a5d8b1efb92221f98b2427730322c909b17a9bfeb8ea` |
+| `mobile/delete-all-confirm-teal2-light.png` | delete-all | confirm | light | DEL-05, DEL-07 | `fd42962c-78f9-80dc-8009-2a15dc4807d0` | `d44d8663a3e3f9f263e7a4806382b12f8858373199ca23e8e89a210cb6a0f0dc` |
 
 ### 8 Notifications
 
 | File | Screen | State | Theme | Requirements | Board ID | SHA-256 |
 |---|---|---|---|---|---|---|
-| `mobile/notifications-full-teal2-light.png` | notifications | full | light | MED-02, MED-03, MED-04, MED-05, MED-07, APT-02, SET-02 | `fd42962c-78f9-80dc-8009-2a15dd9845fe` | `cbac514768c7dd6d84bd3ea5bbc1b9f033916e3e9755610ef58de7b398072358` |
-| `mobile/notifications-hidden-details-teal2-light.png` | notifications | hidden-details | light | MED-06 | `fd42962c-78f9-80dc-8009-2a15ddc22aca` | `7f317123541607da5d34ccd123281bdf701216d8852d3df9bfd4222533dcb163` |
+| `mobile/notifications-full-teal2-light.png` | notifications | full | light | MED-02, MED-03, MED-04, MED-05, MED-07, APT-02, SET-02 | `fd42962c-78f9-80dc-8009-2a15dd9845fe` | `9078b21ed41b49e198248ed1391041efed5a51ba9ef1c9151d2fda66f5e90241` |
+| `mobile/notifications-hidden-details-teal2-light.png` | notifications | hidden-details | light | MED-06 | `fd42962c-78f9-80dc-8009-2a15ddc22aca` | `fb667ac376af1849c5e4fbb22539c7425970150137072ed38e5dba2aec2caa20` |
 
 ### 9 Large text and dark
 
 | File | Screen | State | Theme | Requirements | Board ID | SHA-256 |
 |---|---|---|---|---|---|---|
-| `mobile/home-due-bm-large-text-teal2-light.png` | home-due-bm-large-text | due | light | SET-03, NFR-03, NFR-04 | `fd42962c-78f9-80dc-8009-2a15e373d468` | `4283cf555bcec329180b63e153ee53a2c2f1705666402a820bd755925f3a05de` |
-| `mobile/setup-notice-bm-large-text-teal2-light.png` | setup-notice-bm-large-text | default | light | SET-03, SET-07a, NFR-04 | `fd42962c-78f9-80dc-8009-2a15e3a41a76` | `9721a6ec363b73c95fdac594c8d94ef2bdf26869d74d728ce1d09240c32fe726` |
-| `mobile/add-medicine-bm-large-text-teal2-light.png` | add-medicine-bm-large-text | filled | light | SET-03, NFR-04 | `fd42962c-78f9-80dc-8009-2a15e3b38b7d` | `b7bd645d6d6fbbfa00dd044ac6bb59e039903dbd8cf4397fa24ab042c0908814` |
-| `mobile/add-reading-bp-bm-large-text-teal2-light.png` | add-reading-bp-bm-large-text | filled | light | SET-03, NFR-04, REC-03 | `fd42962c-78f9-80dc-8009-2a15e3d7fe47` | `ab797b341e8e56dc70e1b9ded68316990100847cf3cc1a8abcfc9c4f2f613824` |
-| `mobile/home-due-teal2-dark.png` | Home (today) | items due | dark | SET-06, MED-03, MED-04, MED-05 | `fd42962c-78f9-80dc-8009-2a15e3fa94b0` | `3e1f74ea49b4af9e4c7042ee7e0c78d3253e6d58d1af4cd81cdea8e958f5157a` |
-| `mobile/home-notifications-off-teal2-dark.png` | home | notifications-off | dark | SET-13 | `fd42962c-78f9-80dc-8009-2a15e41bda94` | `12cfaed6adddfa7329109cc4a323a38a134c221d7d9282206837eee645c16fb6` |
-| `mobile/add-reading-glucose-filled-teal2-dark.png` | add-reading-glucose | filled | dark | REC-01, REC-05, REC-06 | `fd42962c-78f9-80dc-8009-2a15e43f0284` | `bb64853313510ac8d6c4b066cc2bb64e10b44a26f7d2b70d14cfb8c90a9029da` |
-| `mobile/summary-month-data-teal2-dark.png` | summary-month | data | dark | SUM-02, SUM-05 | `fd42962c-78f9-80dc-8009-2a15e479a92e` | `0003f648c0b2b237ac8ddf45d293454cd4c5eb2c9260cf7dba6430b4a2cf6422` |
-| `mobile/settings-default-teal2-dark.png` | settings | default | dark | MED-06, SET-09, DEL-05 | `fd42962c-78f9-80dc-8009-2a15e4d123fe` | `b3fdf726b25064cc9feb098492fca71efbca15487d77704fd5eedec3d6bccca8` |
+| `mobile/home-due-bm-large-text-teal2-light.png` | home-due-bm-large-text | due | light | SET-03, NFR-03, NFR-04 | `fd42962c-78f9-80dc-8009-2a15e373d468` | `47756e9a17927c295faa22b0d25c850daedb84d83168c5fe108650b431d9e68b` |
+| `mobile/setup-notice-bm-large-text-teal2-light.png` | setup-notice-bm-large-text | default | light | SET-03, SET-07a, NFR-04 | `fd42962c-78f9-80dc-8009-2a15e3a41a76` | `370c931d233b1e0a79c13c905c85299336307fb5dd33d3fdb3038f0a917525f0` |
+| `mobile/add-medicine-bm-large-text-teal2-light.png` | add-medicine-bm-large-text | filled | light | SET-03, NFR-04 | `fd42962c-78f9-80dc-8009-2a15e3b38b7d` | `512ce2264a503e0f5ba33d16a074d2e87d9f9f85ce43c270dea5f7cdd887751f` |
+| `mobile/add-reading-bp-bm-large-text-teal2-light.png` | add-reading-bp-bm-large-text | filled | light | SET-03, NFR-04, REC-03 | `fd42962c-78f9-80dc-8009-2a15e3d7fe47` | `635b15db247af7908814467adb7dad9c6847a909bdfc7579bc93d3bcb742d016` |
+| `mobile/home-due-teal2-dark.png` | Home (today) | items due | dark | SET-06, MED-03, MED-04, MED-05 | `fd42962c-78f9-80dc-8009-2a15e3fa94b0` | `1771149d06d1741b61cdf528696a3431064f8db5546672e01bddd54d8a3deb75` |
+| `mobile/home-notifications-off-teal2-dark.png` | home | notifications-off | dark | SET-13 | `fd42962c-78f9-80dc-8009-2a15e41bda94` | `5614e11cefad9b1aa3d0ced8e00f7853bae3df2dcf0dfd6b7c502e5b437357bf` |
+| `mobile/add-reading-glucose-filled-teal2-dark.png` | add-reading-glucose | filled | dark | REC-01, REC-05, REC-06 | `fd42962c-78f9-80dc-8009-2a15e43f0284` | `5ab6f0bab90a14e25d0ba0825e4db14f20230d0d8bc4e269b9af4146e1b7de36` |
+| `mobile/summary-month-data-teal2-dark.png` | summary-month | data | dark | SUM-02, SUM-05 | `fd42962c-78f9-80dc-8009-2a15e479a92e` | `2233c5e01667bfb34ecccfd6d7d7d382a335d41c2a7345326954e7e59689395d` |
+| `mobile/settings-default-teal2-dark.png` | settings | default | dark | MED-06, SET-09, DEL-05 | `fd42962c-78f9-80dc-8009-2a15e4d123fe` | `87b25d9d74c95222560406d3b9251d29f3f2b8e78fba95d84ad856856db6b8fa` |
